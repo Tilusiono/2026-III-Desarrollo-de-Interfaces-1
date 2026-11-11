@@ -1,15 +1,12 @@
 {
-  "name": "leoncio-rojas",
+  "name": "proyecto-interfaces",
   "version": "1.0.0",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
-    "start": "node Server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'Build OK'"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
     "@popperjs/core": "file:../../npm/popperjs-core-2.11.8.tgz",
     "bootstrap": "file:../../npm/bootstrap-5.3.8.tgz",
