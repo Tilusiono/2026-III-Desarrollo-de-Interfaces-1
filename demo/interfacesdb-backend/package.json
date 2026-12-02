@@ -1,0 +1,23 @@
+{
+  "name": "interfacesdb-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "check": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+    "dependencies": {
+    "express": "file:libs/express-4.21.2.tgz",
+    "mysql2": "file:libs/mysql2-3.12.0.tgz",
+    "dotenv": "file:libs/dotenv-16.4.7.tgz",
+    "cors": "file:libs/cors-2.8.5.tgz",
+    "helmet": "file:libs/helmet-8.0.0.tgz",
+    "zod": "file:libs/zod-3.24.2.tgz",
+    "swagger-ui-express": "file:libs/swagger-ui-express-5.0.1.tgz"
+  }
+}
