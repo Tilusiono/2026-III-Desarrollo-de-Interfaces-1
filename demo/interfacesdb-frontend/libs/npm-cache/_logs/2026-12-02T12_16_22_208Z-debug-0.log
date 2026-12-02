@@ -1,0 +1,343 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.16.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\.npmrc
+5 silly config load:file:C:\Users\ALUMNO\.npmrc
+6 silly config load:file:C:\Users\ALUMNO\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--offline" "--cache" ".\\libs\\npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\libs\npm-cache\_logs\2026-12-02T12_16_22_208Z-
+10 verbose logfile C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\libs\npm-cache\_logs\2026-12-02T12_16_22_208Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 silly audit report null
+16 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-win32-arm64-msvc
+17 silly reify mark deleted [
+17 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-win32-arm64-msvc'
+17 silly reify ]
+18 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-linux-x64-musl
+19 silly reify mark deleted [
+19 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-linux-x64-musl'
+19 silly reify ]
+20 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-linux-x64-gnu
+21 silly reify mark deleted [
+21 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-linux-x64-gnu'
+21 silly reify ]
+22 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-linux-arm64-musl
+23 silly reify mark deleted [
+23 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-linux-arm64-musl'
+23 silly reify ]
+24 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-linux-arm64-gnu
+25 silly reify mark deleted [
+25 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-linux-arm64-gnu'
+25 silly reify ]
+26 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-linux-arm-gnueabihf
+27 silly reify mark deleted [
+27 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-linux-arm-gnueabihf'
+27 silly reify ]
+28 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-freebsd-x64
+29 silly reify mark deleted [
+29 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-freebsd-x64'
+29 silly reify ]
+30 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-darwin-x64
+31 silly reify mark deleted [
+31 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-darwin-x64'
+31 silly reify ]
+32 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-darwin-arm64
+33 silly reify mark deleted [
+33 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-darwin-arm64'
+33 silly reify ]
+34 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\lightningcss-android-arm64
+35 silly reify mark deleted [
+35 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\lightningcss-android-arm64'
+35 silly reify ]
+36 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\fsevents
+37 silly reify mark deleted [
+37 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\fsevents'
+37 silly reify ]
+38 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-win32-arm64-msvc
+39 silly reify mark deleted [
+39 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-win32-arm64-msvc'
+39 silly reify ]
+40 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-wasm32-wasi
+41 silly reify mark deleted [
+41 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-wasm32-wasi'
+41 silly reify ]
+42 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\core
+43 silly reify mark deleted [
+43 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\core'
+43 silly reify ]
+44 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\runtime
+45 silly reify mark deleted [
+45 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\runtime'
+45 silly reify ]
+46 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@napi-rs\wasm-runtime
+47 silly reify mark deleted [
+47 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@napi-rs\\wasm-runtime'
+47 silly reify ]
+48 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\wasi-threads
+49 silly reify mark deleted [
+49 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\wasi-threads'
+49 silly reify ]
+50 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@tybys\wasm-util
+51 silly reify mark deleted [
+51 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@tybys\\wasm-util'
+51 silly reify ]
+52 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-openharmony-arm64
+53 silly reify mark deleted [
+53 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-openharmony-arm64'
+53 silly reify ]
+54 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-linux-x64-musl
+55 silly reify mark deleted [
+55 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-linux-x64-musl'
+55 silly reify ]
+56 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-linux-x64-gnu
+57 silly reify mark deleted [
+57 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-linux-x64-gnu'
+57 silly reify ]
+58 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-linux-s390x-gnu
+59 silly reify mark deleted [
+59 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-linux-s390x-gnu'
+59 silly reify ]
+60 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-linux-ppc64-gnu
+61 silly reify mark deleted [
+61 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-linux-ppc64-gnu'
+61 silly reify ]
+62 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-linux-arm64-musl
+63 silly reify mark deleted [
+63 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-linux-arm64-musl'
+63 silly reify ]
+64 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-linux-arm64-gnu
+65 silly reify mark deleted [
+65 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-linux-arm64-gnu'
+65 silly reify ]
+66 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-linux-arm-gnueabihf
+67 silly reify mark deleted [
+67 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-linux-arm-gnueabihf'
+67 silly reify ]
+68 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-freebsd-x64
+69 silly reify mark deleted [
+69 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-freebsd-x64'
+69 silly reify ]
+70 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-darwin-x64
+71 silly reify mark deleted [
+71 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-darwin-x64'
+71 silly reify ]
+72 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-darwin-arm64
+73 silly reify mark deleted [
+73 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-darwin-arm64'
+73 silly reify ]
+74 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-android-arm64
+75 silly reify mark deleted [
+75 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-android-arm64'
+75 silly reify ]
+76 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-android-arm-eabi
+77 silly reify mark deleted [
+77 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-android-arm-eabi'
+77 silly reify ]
+78 http cache vite@file:C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\libs\vite-8.3.5.tgz 0ms (cache hit)
+79 http cache zod@file:C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\libs\zod-3.24.2.tgz 0ms (cache hit)
+80 http cache tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz 0ms (cache hit)
+81 http cache source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz 0ms (cache hit)
+82 http cache tslib@https://registry.npmjs.org/tslib/-/tslib-2.9.1.tgz 0ms (cache hit)
+83 http cache rxjs@file:C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\libs\rxjs-7.8.2.tgz 0ms (cache hit)
+84 http cache rolldown@https://registry.npmjs.org/rolldown/-/rolldown-1.2.19.tgz 0ms (cache hit)
+85 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.34.tgz 0ms (cache hit)
+86 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz 0ms (cache hit)
+87 http cache picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+88 http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 0ms (cache hit)
+89 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz 0ms (cache hit)
+90 http cache lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz 0ms (cache hit)
+91 http cache @tybys/wasm-util@https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.5.tgz 0ms (cache hit)
+92 http cache @rolldown/pluginutils@https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.1.1.tgz 0ms (cache hit)
+93 http cache lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz 0ms (cache hit)
+94 http cache detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 0ms (cache hit)
+95 http cache @oxc-project/types@https://registry.npmjs.org/@oxc-project/types/-/types-0.156.0.tgz 0ms (cache hit)
+96 http cache @rolldown/binding-win32-x64-msvc@https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.19.tgz 0ms (cache hit)
+97 http cache @napi-rs/wasm-runtime@https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.6.tgz 0ms (cache hit)
+98 http cache @emnapi/wasi-threads@https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-2.2.0.tgz 0ms (cache hit)
+99 http cache @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-2.0.0-beta.2.tgz 0ms (cache hit)
+100 silly tarball no local data for @tybys/wasm-util@https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.5.tgz. Extracting by manifest.
+101 silly tarball no local data for @napi-rs/wasm-runtime@https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.6.tgz. Extracting by manifest.
+102 http cache @emnapi/core@https://registry.npmjs.org/@emnapi/core/-/core-2.0.0-beta.2.tgz 0ms (cache hit)
+103 silly tarball no local data for @emnapi/wasi-threads@https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-2.2.0.tgz. Extracting by manifest.
+104 silly tarball no local data for @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-2.0.0-beta.2.tgz. Extracting by manifest.
+105 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@tybys\wasm-util
+106 silly reify mark deleted [
+106 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@tybys\\wasm-util'
+106 silly reify ]
+107 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@napi-rs\wasm-runtime
+108 silly reify mark deleted [
+108 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@napi-rs\\wasm-runtime'
+108 silly reify ]
+109 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-wasm32-wasi
+110 silly reify mark deleted [
+110 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-wasm32-wasi'
+110 silly reify ]
+111 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\core
+112 silly reify mark deleted [
+112 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\core'
+112 silly reify ]
+113 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\runtime
+114 silly reify mark deleted [
+114 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\runtime'
+114 silly reify ]
+115 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\wasi-threads
+116 silly reify mark deleted [
+116 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\wasi-threads'
+116 silly reify ]
+117 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@napi-rs\wasm-runtime
+118 silly reify mark deleted [
+118 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@napi-rs\\wasm-runtime'
+118 silly reify ]
+119 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-wasm32-wasi
+120 silly reify mark deleted [
+120 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-wasm32-wasi'
+120 silly reify ]
+121 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\core
+122 silly reify mark deleted [
+122 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\core'
+122 silly reify ]
+123 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\runtime
+124 silly reify mark deleted [
+124 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\runtime'
+124 silly reify ]
+125 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@tybys\wasm-util
+126 silly reify mark deleted [
+126 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@tybys\\wasm-util'
+126 silly reify ]
+127 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\wasi-threads
+128 silly reify mark deleted [
+128 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\wasi-threads'
+128 silly reify ]
+129 silly tarball no local data for @emnapi/core@https://registry.npmjs.org/@emnapi/core/-/core-2.0.0-beta.2.tgz. Extracting by manifest.
+130 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\wasi-threads
+131 silly reify mark deleted [
+131 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\wasi-threads'
+131 silly reify ]
+132 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\core
+133 silly reify mark deleted [
+133 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\core'
+133 silly reify ]
+134 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@napi-rs\wasm-runtime
+135 silly reify mark deleted [
+135 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@napi-rs\\wasm-runtime'
+135 silly reify ]
+136 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-wasm32-wasi
+137 silly reify mark deleted [
+137 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-wasm32-wasi'
+137 silly reify ]
+138 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\runtime
+139 silly reify mark deleted [
+139 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\runtime'
+139 silly reify ]
+140 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@tybys\wasm-util
+141 silly reify mark deleted [
+141 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@tybys\\wasm-util'
+141 silly reify ]
+142 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\runtime
+143 silly reify mark deleted [
+143 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\runtime'
+143 silly reify ]
+144 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@napi-rs\wasm-runtime
+145 silly reify mark deleted [
+145 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@napi-rs\\wasm-runtime'
+145 silly reify ]
+146 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-wasm32-wasi
+147 silly reify mark deleted [
+147 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-wasm32-wasi'
+147 silly reify ]
+148 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\core
+149 silly reify mark deleted [
+149 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\core'
+149 silly reify ]
+150 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@tybys\wasm-util
+151 silly reify mark deleted [
+151 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@tybys\\wasm-util'
+151 silly reify ]
+152 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\wasi-threads
+153 silly reify mark deleted [
+153 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\wasi-threads'
+153 silly reify ]
+154 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\core
+155 silly reify mark deleted [
+155 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\core'
+155 silly reify ]
+156 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@napi-rs\wasm-runtime
+157 silly reify mark deleted [
+157 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@napi-rs\\wasm-runtime'
+157 silly reify ]
+158 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@rolldown\binding-wasm32-wasi
+159 silly reify mark deleted [
+159 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@rolldown\\binding-wasm32-wasi'
+159 silly reify ]
+160 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\wasi-threads
+161 silly reify mark deleted [
+161 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\wasi-threads'
+161 silly reify ]
+162 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@emnapi\runtime
+163 silly reify mark deleted [
+163 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@emnapi\\runtime'
+163 silly reify ]
+164 verbose reify failed optional dependency C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend\node_modules\@tybys\wasm-util
+165 silly reify mark deleted [
+165 silly reify   'C:\\Users\\ALUMNO\\Downloads\\interfacesdb\\interfacesdb-frontend\\node_modules\\@tybys\\wasm-util'
+165 silly reify ]
+166 silly ADD node_modules/zod
+167 silly ADD node_modules/vite
+168 silly ADD node_modules/tslib
+169 silly ADD node_modules/tinyglobby
+170 silly ADD node_modules/source-map-js
+171 silly ADD node_modules/rxjs
+172 silly ADD node_modules/rolldown
+173 silly ADD node_modules/postcss
+174 silly ADD node_modules/picomatch
+175 silly ADD node_modules/picocolors
+176 silly ADD node_modules/nanoid
+177 silly ADD node_modules/lightningcss-win32-x64-msvc
+178 silly ADD
+179 silly ADD
+180 silly ADD
+181 silly ADD
+182 silly ADD
+183 silly ADD
+184 silly ADD
+185 silly ADD
+186 silly ADD
+187 silly ADD
+188 silly ADD node_modules/lightningcss
+189 silly ADD
+190 silly ADD node_modules/fdir
+191 silly ADD node_modules/detect-libc
+192 silly ADD
+193 silly ADD node_modules/@rolldown/pluginutils
+194 silly ADD node_modules/@rolldown/binding-win32-x64-msvc
+195 silly ADD
+196 silly ADD
+197 silly ADD
+198 silly ADD
+199 silly ADD
+200 silly ADD
+201 silly ADD
+202 silly ADD
+203 silly ADD
+204 silly ADD
+205 silly ADD
+206 silly ADD
+207 silly ADD
+208 silly ADD
+209 silly ADD
+210 silly ADD node_modules/@oxc-project/types
+211 silly ADD
+212 silly ADD
+213 silly ADD
+214 silly ADD
+215 verbose cwd C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-frontend
+216 verbose os Windows_NT 10.0.26200
+217 verbose node v22.16.0
+218 verbose npm  v10.9.2
+219 verbose exit 0
+220 info ok
