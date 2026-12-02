@@ -1,0 +1,230 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.16.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-backend\.npmrc
+5 silly config load:file:C:\Users\ALUMNO\.npmrc
+6 silly config load:file:C:\Users\ALUMNO\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\libs\\npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-backend\libs\npm-cache\_logs\2026-12-02T12_15_04_498Z-
+10 verbose logfile C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-backend\libs\npm-cache\_logs\2026-12-02T12_15_04_498Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+15 silly reify moves {}
+16 silly audit bulk request {
+16 silly audit   '@scarf/scarf': [ '1.4.0' ],
+16 silly audit   accepts: [ '1.3.8' ],
+16 silly audit   'array-flatten': [ '1.1.1' ],
+16 silly audit   'aws-ssl-profiles': [ '1.1.2' ],
+16 silly audit   'body-parser': [ '1.20.3' ],
+16 silly audit   bytes: [ '3.1.2' ],
+16 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+16 silly audit   'call-bound': [ '1.0.4' ],
+16 silly audit   'content-disposition': [ '0.5.4' ],
+16 silly audit   'content-type': [ '1.0.5' ],
+16 silly audit   cookie: [ '0.7.1' ],
+16 silly audit   'cookie-signature': [ '1.0.6' ],
+16 silly audit   cors: [ '2.8.5' ],
+16 silly audit   debug: [ '2.6.9' ],
+16 silly audit   denque: [ '2.1.0' ],
+16 silly audit   depd: [ '2.0.0' ],
+16 silly audit   destroy: [ '1.2.0' ],
+16 silly audit   dotenv: [ '16.4.7' ],
+16 silly audit   'dunder-proto': [ '1.0.1' ],
+16 silly audit   'ee-first': [ '1.1.1' ],
+16 silly audit   encodeurl: [ '2.0.3', '1.0.4' ],
+16 silly audit   'es-define-property': [ '1.0.1' ],
+16 silly audit   'es-errors': [ '1.3.0' ],
+16 silly audit   'es-object-atoms': [ '1.1.2' ],
+16 silly audit   'escape-html': [ '1.0.3' ],
+16 silly audit   etag: [ '1.8.1' ],
+16 silly audit   express: [ '4.21.2' ],
+16 silly audit   finalhandler: [ '1.3.1' ],
+16 silly audit   forwarded: [ '0.2.0' ],
+16 silly audit   fresh: [ '0.5.2' ],
+16 silly audit   'function-bind': [ '1.1.2' ],
+16 silly audit   'generate-function': [ '2.3.1' ],
+16 silly audit   'get-intrinsic': [ '1.3.0' ],
+16 silly audit   'get-proto': [ '1.0.1' ],
+16 silly audit   gopd: [ '1.2.0' ],
+16 silly audit   'has-symbols': [ '1.1.0' ],
+16 silly audit   hasown: [ '2.0.4' ],
+16 silly audit   helmet: [ '8.0.0' ],
+16 silly audit   'http-errors': [ '2.0.0' ],
+16 silly audit   'iconv-lite': [ '0.4.24', '0.6.3' ],
+16 silly audit   inherits: [ '2.0.4' ],
+16 silly audit   'ipaddr.js': [ '1.9.1' ],
+16 silly audit   'is-property': [ '1.0.2' ],
+16 silly audit   long: [ '5.3.2' ],
+16 silly audit   'lru.min': [ '1.1.5' ],
+16 silly audit   'math-intrinsics': [ '1.1.0' ],
+16 silly audit   'media-typer': [ '0.3.0' ],
+16 silly audit   'merge-descriptors': [ '1.0.3' ],
+16 silly audit   methods: [ '1.1.2' ],
+16 silly audit   mime: [ '1.6.0' ],
+16 silly audit   'mime-db': [ '1.52.0' ],
+16 silly audit   'mime-types': [ '2.1.35' ],
+16 silly audit   ms: [ '2.0.0', '2.1.3' ],
+16 silly audit   mysql2: [ '3.12.0' ],
+16 silly audit   'named-placeholders': [ '1.1.6' ],
+16 silly audit   negotiator: [ '0.6.3' ],
+16 silly audit   'object-assign': [ '4.1.1' ],
+16 silly audit   'object-inspect': [ '1.13.4' ],
+16 silly audit   'on-finished': [ '2.4.1' ],
+16 silly audit   parseurl: [ '1.3.3' ],
+16 silly audit   'path-to-regexp': [ '0.1.12' ],
+16 silly audit   'proxy-addr': [ '2.0.8' ],
+16 silly audit   qs: [ '6.13.0' ],
+16 silly audit   'range-parser': [ '1.2.1' ],
+16 silly audit   'raw-body': [ '2.5.2' ],
+16 silly audit   'safe-buffer': [ '5.2.1' ],
+16 silly audit   'safer-buffer': [ '2.1.2' ],
+16 silly audit   send: [ '0.19.0' ],
+16 silly audit   'seq-queue': [ '0.0.5' ],
+16 silly audit   'serve-static': [ '1.16.2' ],
+16 silly audit   setprototypeof: [ '1.2.0' ],
+16 silly audit   'side-channel': [ '1.1.1' ],
+16 silly audit   'side-channel-list': [ '1.0.1' ],
+16 silly audit   'side-channel-map': [ '1.0.1' ],
+16 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+16 silly audit   sqlstring: [ '2.3.3' ],
+16 silly audit   statuses: [ '2.0.1' ],
+16 silly audit   'swagger-ui-dist': [ '5.35.0' ],
+16 silly audit   'swagger-ui-express': [ '5.0.1' ],
+16 silly audit   toidentifier: [ '1.0.1' ],
+16 silly audit   'type-is': [ '1.6.18' ],
+16 silly audit   unpipe: [ '1.0.0' ],
+16 silly audit   'utils-merge': [ '1.0.1' ],
+16 silly audit   vary: [ '1.1.2' ],
+16 silly audit   zod: [ '3.24.2' ]
+16 silly audit }
+17 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 851ms
+18 silly audit report {
+18 silly audit report   'body-parser': [
+18 silly audit report     {
+18 silly audit report       id: 1123977,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-v422-hmwv-36x6',
+18 silly audit report       title: 'body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement',
+18 silly audit report       severity: 'low',
+18 silly audit report       vulnerable_versions: '<1.20.6',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     },
+18 silly audit report     {
+18 silly audit report       id: 1243073,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-27r3-jxmh-p828',
+18 silly audit report       title: 'body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body',
+18 silly audit report       severity: 'high',
+18 silly audit report       vulnerable_versions: '<1.20.9',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     }
+18 silly audit report   ],
+18 silly audit report   mysql2: [
+18 silly audit report     {
+18 silly audit report       id: 1158532,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-rgwj-5xj2-c3m3',
+18 silly audit report       title: 'MySQL2: Unbounded zlib inflate in compressed MySQL protocol handler allows decompression-bomb DoS',
+18 silly audit report       severity: 'moderate',
+18 silly audit report       vulnerable_versions: '<=3.23.0',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     },
+18 silly audit report     {
+18 silly audit report       id: 1153173,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-3f6p-5ww8-9rcr',
+18 silly audit report       title: 'MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials',
+18 silly audit report       severity: 'high',
+18 silly audit report       vulnerable_versions: '<3.22.0',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     }
+18 silly audit report   ],
+18 silly audit report   'path-to-regexp': [
+18 silly audit report     {
+18 silly audit report       id: 1115527,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-37ch-88jc-xwx2',
+18 silly audit report       title: 'path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters',
+18 silly audit report       severity: 'high',
+18 silly audit report       vulnerable_versions: '<0.1.13',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     }
+18 silly audit report   ],
+18 silly audit report   qs: [
+18 silly audit report     {
+18 silly audit report       id: 1158507,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-4mjr-xmp4-gh2g',
+18 silly audit report       title: 'qs: Denial of Service via Attacker Controlled isBuffer',
+18 silly audit report       severity: 'moderate',
+18 silly audit report       vulnerable_versions: '>=2.2.5 <6.16.0',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     },
+18 silly audit report     {
+18 silly audit report       id: 1119502,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-q8mj-m7cp-5q26',
+18 silly audit report       title: 'qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set',
+18 silly audit report       severity: 'moderate',
+18 silly audit report       vulnerable_versions: '>=6.11.1 <=6.15.1',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     },
+18 silly audit report     {
+18 silly audit report       id: 1113161,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-w7fw-mjwx-w883',
+18 silly audit report       title: "qs's arrayLimit bypass in comma parsing allows denial of service",
+18 silly audit report       severity: 'low',
+18 silly audit report       vulnerable_versions: '>=6.7.0 <=6.14.1',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     },
+18 silly audit report     {
+18 silly audit report       id: 1113719,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-6rw7-vpxm-498p',
+18 silly audit report       title: "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
+18 silly audit report       severity: 'moderate',
+18 silly audit report       vulnerable_versions: '<6.14.1',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     },
+18 silly audit report     {
+18 silly audit report       id: 1243687,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-6pq8-jhm2-2vcw',
+18 silly audit report       title: "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+18 silly audit report       severity: 'moderate',
+18 silly audit report       vulnerable_versions: '>=6.7.0 <=6.16.0',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     }
+18 silly audit report   ],
+18 silly audit report   zod: [
+18 silly audit report     {
+18 silly audit report       id: 1243066,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-mrhx-c7xc-m3w5',
+18 silly audit report       title: 'Zod can exhaust memory while validating oversized constrained collections',
+18 silly audit report       severity: 'high',
+18 silly audit report       vulnerable_versions: '<4.6.6',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     }
+18 silly audit report   ]
+18 silly audit report }
+19 silly packumentCache corgi:https://registry.npmjs.org/body-parser cache-miss
+20 silly packumentCache corgi:https://registry.npmjs.org/mysql2 cache-miss
+21 silly packumentCache corgi:https://registry.npmjs.org/path-to-regexp cache-miss
+22 silly packumentCache corgi:https://registry.npmjs.org/qs cache-miss
+23 silly packumentCache corgi:https://registry.npmjs.org/zod cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/mysql2 466ms (cache updated)
+25 silly packumentCache corgi:https://registry.npmjs.org/mysql2 set size:undefined disposed:false
+26 silly packumentCache corgi:https://registry.npmjs.org/express cache-miss
+27 silly packumentCache corgi:https://registry.npmjs.org/swagger-ui-express cache-miss
+28 verbose cwd C:\Users\ALUMNO\Downloads\interfacesdb\interfacesdb-backend
+29 verbose os Windows_NT 10.0.26200
+30 verbose node v22.16.0
+31 verbose npm  v10.9.2
+32 verbose exit 0
+33 info ok

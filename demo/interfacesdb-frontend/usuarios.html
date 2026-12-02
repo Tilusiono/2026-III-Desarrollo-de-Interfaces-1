@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Usuarios · InterfacesDB</title>
+</head>
+<body>
+  <nav>
+    <a href="/">Inicio</a>
+    <a href="/usuarios.html" aria-current="page">Usuarios</a>
+  </nav>
+
+  <main>
+    <h1>Usuarios</h1>
+    <p class="subtitulo">Registra, busca y administra los usuarios del sistema.</p>
+    <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+
+    <!-- novalidate: la validación la hace Zod (mensajes propios y las mismas reglas que el backend).
+         Los atributos HTML5 se mantienen por semántica, accesibilidad y teclado móvil. -->
+    <form id="form-usuario" data-titulo="Nuevo usuario" novalidate>
+      <fieldset>
+        <legend>Nuevo usuario</legend>
+        <input type="hidden" name="id">
+
+        <label>Nombre *
+          <input name="NOM" required minlength="2" maxlength="100" autocomplete="given-name">
+          <small data-error="NOM"></small>
+        </label>
+        <label>Apellidos *
+          <input name="APE" required minlength="2" maxlength="100" autocomplete="family-name">
+          <small data-error="APE"></small>
+        </label>
+        <label>Correo *
+          <input name="CORREO" type="email" required maxlength="150" autocomplete="email">
+          <small data-error="CORREO"></small>
+        </label>
+        <label>Fecha de nacimiento
+          <input name="FECHA_NACIMIENTO" type="date">
+          <small data-error="FECHA_NACIMIENTO"></small>
+        </label>
+        <label><span><input name="ACTIVO" type="checkbox" checked> Activo</span></label>
+
+        <div>
+          <button type="submit">Guardar</button>
+          <button type="button" id="cancelar">Cancelar</button>
+        </div>
+      </fieldset>
+    </form>
+
+    <form id="filtros" role="search" novalidate>
+      <fieldset>
+        <legend>Buscar</legend>
+        <label>Nombre <input name="nombre" maxlength="100"><small data-error="nombre"></small></label>
+        <label>Apellido <input name="apellido" maxlength="100"><small data-error="apellido"></small></label>
+        <label>Correo <input name="correo" maxlength="150"><small data-error="correo"></small></label>
+        <label>Estado
+          <select name="activo">
+            <option value="">Todos</option>
+            <option value="true">Activos</option>
+            <option value="false">Inactivos</option>
+          </select>
+          <small data-error="activo"></small>
+        </label>
+        <label>Página <input name="pagina" type="number" min="1" step="1" value="1"><small data-error="pagina"></small></label>
+        <label>Por página <input name="limite" type="number" min="1" max="100" step="1" value="20"><small data-error="limite"></small></label>
+        <div><button type="reset">Limpiar</button></div>
+      </fieldset>
+    </form>
+
+    <div class="tarjeta tabla">
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Nombre</th><th>Correo</th><th>Nacimiento</th><th>Estado</th><th></th></tr>
+        </thead>
+        <tbody id="tabla"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <dialog id="confirmacion">
+    <form method="dialog">
+      <p></p>
+      <menu><button value="no">Cancelar</button><button value="si" class="peligro">Confirmar</button></menu>
+    </form>
+  </dialog>
+
+  <script type="module" src="/src/usuarios/usuario.page.js"></script>
+</body>
+</html>

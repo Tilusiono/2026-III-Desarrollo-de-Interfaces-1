@@ -1,0 +1,203 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\DAMN\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@12.0.1
+2 info using node@v24.19.0
+3 silly config load:file:C:\Users\DAMN\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\DAMN\Downloads\interfacesdb-backend-poo-data-openapi\interfacesdb-backend\.npmrc
+5 silly config load:file:C:\Users\DAMN\.npmrc
+6 silly config load:file:C:\Users\DAMN\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--offline" "--cache" ".\\libs\\npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\DAMN\Downloads\interfacesdb-backend-poo-data-openapi\interfacesdb-backend\libs\npm-cache\_logs\2026-11-18T11_01_48_010Z-
+10 verbose logfile C:\Users\DAMN\Downloads\interfacesdb-backend-poo-data-openapi\interfacesdb-backend\libs\npm-cache\_logs\2026-11-18T11_01_48_010Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+14 silly idealTree buildDeps
+15 silly reify moves {}
+16 silly audit report null
+17 http cache zod@file:C:/Users/DAMN/Downloads/interfacesdb-backend-poo-data-openapi/interfacesdb-backend/libs/zod-3.24.2.tgz 0ms (cache hit)
+18 http cache utils-merge@https://registry.npmjs.org/utils-merge/-/utils-merge-1.0.1.tgz 0ms (cache hit)
+19 http cache toidentifier@https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz 0ms (cache hit)
+20 http cache vary@https://registry.npmjs.org/vary/-/vary-1.1.2.tgz 0ms (cache hit)
+21 http cache swagger-ui-express@file:C:/Users/DAMN/Downloads/interfacesdb-backend-poo-data-openapi/interfacesdb-backend/libs/swagger-ui-express-5.0.1.tgz 0ms (cache hit)
+22 http cache type-is@https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz 0ms (cache hit)
+23 http cache sqlstring@https://registry.npmjs.org/sqlstring/-/sqlstring-2.3.3.tgz 0ms (cache hit)
+24 http cache statuses@https://registry.npmjs.org/statuses/-/statuses-2.0.1.tgz 0ms (cache hit)
+25 http cache swagger-ui-dist@https://registry.npmjs.org/swagger-ui-dist/-/swagger-ui-dist-5.35.0.tgz 0ms (cache hit)
+26 http cache unpipe@https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz 0ms (cache hit)
+27 http cache side-channel-weakmap@https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz 0ms (cache hit)
+28 http cache side-channel-map@https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz 0ms (cache hit)
+29 http cache side-channel@https://registry.npmjs.org/side-channel/-/side-channel-1.1.1.tgz 0ms (cache hit)
+30 http cache side-channel-list@https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.1.tgz 0ms (cache hit)
+31 http cache safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 0ms (cache hit)
+32 http cache serve-static@https://registry.npmjs.org/serve-static/-/serve-static-1.16.2.tgz 0ms (cache hit)
+33 http cache setprototypeof@https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz 0ms (cache hit)
+34 http cache raw-body@https://registry.npmjs.org/raw-body/-/raw-body-2.5.2.tgz 0ms (cache hit)
+35 http cache safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz 0ms (cache hit)
+36 http cache seq-queue@https://registry.npmjs.org/seq-queue/-/seq-queue-0.0.5.tgz 0ms (cache hit)
+37 http cache send@https://registry.npmjs.org/send/-/send-0.19.0.tgz 0ms (cache hit)
+38 http cache range-parser@https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz 0ms (cache hit)
+39 http cache parseurl@https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz 0ms (cache hit)
+40 http cache qs@https://registry.npmjs.org/qs/-/qs-6.13.0.tgz 0ms (cache hit)
+41 http cache path-to-regexp@https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-0.1.12.tgz 0ms (cache hit)
+42 http cache object-inspect@https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.4.tgz 0ms (cache hit)
+43 http cache proxy-addr@https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.8.tgz 0ms (cache hit)
+44 http cache negotiator@https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz 0ms (cache hit)
+45 http cache named-placeholders@https://registry.npmjs.org/named-placeholders/-/named-placeholders-1.1.6.tgz 0ms (cache hit)
+46 http cache object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 0ms (cache hit)
+47 http cache on-finished@https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz 0ms (cache hit)
+48 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+49 http cache ms@https://registry.npmjs.org/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+50 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+51 http cache mime@https://registry.npmjs.org/mime/-/mime-1.6.0.tgz 0ms (cache hit)
+52 http cache methods@https://registry.npmjs.org/methods/-/methods-1.1.2.tgz 0ms (cache hit)
+53 http cache media-typer@https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz 0ms (cache hit)
+54 http cache math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 0ms (cache hit)
+55 http cache lru.min@https://registry.npmjs.org/lru.min/-/lru.min-1.1.5.tgz 0ms (cache hit)
+56 http cache long@https://registry.npmjs.org/long/-/long-5.3.2.tgz 0ms (cache hit)
+57 http cache is-property@https://registry.npmjs.org/is-property/-/is-property-1.0.2.tgz 0ms (cache hit)
+58 http cache mysql2@file:C:/Users/DAMN/Downloads/interfacesdb-backend-poo-data-openapi/interfacesdb-backend/libs/mysql2-3.12.0.tgz 0ms (cache hit)
+59 http cache merge-descriptors@https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-1.0.3.tgz 0ms (cache hit)
+60 http cache http-errors@https://registry.npmjs.org/http-errors/-/http-errors-2.0.0.tgz 0ms (cache hit)
+61 http cache iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.4.24.tgz 0ms (cache hit)
+62 http cache helmet@file:C:/Users/DAMN/Downloads/interfacesdb-backend-poo-data-openapi/interfacesdb-backend/libs/helmet-8.0.0.tgz 0ms (cache hit)
+63 http cache inherits@https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 0ms (cache hit)
+64 http cache get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 0ms (cache hit)
+65 http cache hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz 0ms (cache hit)
+66 http cache ipaddr.js@https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz 0ms (cache hit)
+67 http cache gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 0ms (cache hit)
+68 http cache has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 0ms (cache hit)
+69 http cache get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 0ms (cache hit)
+70 http cache forwarded@https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz 0ms (cache hit)
+71 http cache generate-function@https://registry.npmjs.org/generate-function/-/generate-function-2.3.1.tgz 0ms (cache hit)
+72 http cache function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 0ms (cache hit)
+73 http cache finalhandler@https://registry.npmjs.org/finalhandler/-/finalhandler-1.3.1.tgz 0ms (cache hit)
+74 http cache fresh@https://registry.npmjs.org/fresh/-/fresh-0.5.2.tgz 0ms (cache hit)
+75 http cache express@file:C:/Users/DAMN/Downloads/interfacesdb-backend-poo-data-openapi/interfacesdb-backend/libs/express-4.21.2.tgz 0ms (cache hit)
+76 http cache es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz 0ms (cache hit)
+77 http cache etag@https://registry.npmjs.org/etag/-/etag-1.8.1.tgz 0ms (cache hit)
+78 http cache escape-html@https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz 0ms (cache hit)
+79 http cache ee-first@https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz 0ms (cache hit)
+80 http cache es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 0ms (cache hit)
+81 http cache encodeurl@https://registry.npmjs.org/encodeurl/-/encodeurl-2.0.3.tgz 0ms (cache hit)
+82 http cache dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 0ms (cache hit)
+83 http cache es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 0ms (cache hit)
+84 http cache dotenv@file:C:/Users/DAMN/Downloads/interfacesdb-backend-poo-data-openapi/interfacesdb-backend/libs/dotenv-16.4.7.tgz 0ms (cache hit)
+85 http cache destroy@https://registry.npmjs.org/destroy/-/destroy-1.2.0.tgz 0ms (cache hit)
+86 http cache depd@https://registry.npmjs.org/depd/-/depd-2.0.0.tgz 0ms (cache hit)
+87 http cache debug@https://registry.npmjs.org/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+88 http cache cors@file:C:/Users/DAMN/Downloads/interfacesdb-backend-poo-data-openapi/interfacesdb-backend/libs/cors-2.8.5.tgz 0ms (cache hit)
+89 http cache cookie-signature@https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.0.6.tgz 0ms (cache hit)
+90 http cache denque@https://registry.npmjs.org/denque/-/denque-2.1.0.tgz 0ms (cache hit)
+91 http cache cookie@https://registry.npmjs.org/cookie/-/cookie-0.7.1.tgz 0ms (cache hit)
+92 http cache content-type@https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz 0ms (cache hit)
+93 http cache content-disposition@https://registry.npmjs.org/content-disposition/-/content-disposition-0.5.4.tgz 0ms (cache hit)
+94 http cache call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 0ms (cache hit)
+95 http cache aws-ssl-profiles@https://registry.npmjs.org/aws-ssl-profiles/-/aws-ssl-profiles-1.1.2.tgz 0ms (cache hit)
+96 http cache body-parser@https://registry.npmjs.org/body-parser/-/body-parser-1.20.3.tgz 0ms (cache hit)
+97 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+98 http cache encodeurl@https://registry.npmjs.org/encodeurl/-/encodeurl-1.0.4.tgz 0ms (cache hit)
+99 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+100 http cache iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz 0ms (cache hit)
+101 http cache @scarf/scarf@https://registry.npmjs.org/@scarf/scarf/-/scarf-1.4.0.tgz 0ms (cache hit)
+102 http cache array-flatten@https://registry.npmjs.org/array-flatten/-/array-flatten-1.1.1.tgz 0ms (cache hit)
+103 http cache bytes@https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz 0ms (cache hit)
+104 http cache accepts@https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz 0ms (cache hit)
+105 silly ADD node_modules/zod
+106 silly ADD node_modules/vary
+107 silly ADD node_modules/utils-merge
+108 silly ADD node_modules/unpipe
+109 silly ADD node_modules/type-is
+110 silly ADD node_modules/toidentifier
+111 silly ADD node_modules/swagger-ui-express
+112 silly ADD node_modules/swagger-ui-dist
+113 silly ADD node_modules/statuses
+114 silly ADD node_modules/sqlstring
+115 silly ADD node_modules/side-channel-weakmap
+116 silly ADD node_modules/side-channel-map
+117 silly ADD node_modules/side-channel-list
+118 silly ADD node_modules/side-channel
+119 silly ADD node_modules/setprototypeof
+120 silly ADD node_modules/serve-static
+121 silly ADD node_modules/seq-queue
+122 silly ADD node_modules/send
+123 silly ADD node_modules/send/node_modules/ms
+124 silly ADD node_modules/send/node_modules/encodeurl
+125 silly ADD node_modules/safer-buffer
+126 silly ADD node_modules/safe-buffer
+127 silly ADD node_modules/raw-body
+128 silly ADD node_modules/range-parser
+129 silly ADD node_modules/qs
+130 silly ADD node_modules/proxy-addr
+131 silly ADD node_modules/path-to-regexp
+132 silly ADD node_modules/parseurl
+133 silly ADD node_modules/on-finished
+134 silly ADD node_modules/object-inspect
+135 silly ADD node_modules/object-assign
+136 silly ADD node_modules/negotiator
+137 silly ADD node_modules/named-placeholders
+138 silly ADD node_modules/mysql2
+139 silly ADD node_modules/mysql2/node_modules/iconv-lite
+140 silly ADD node_modules/ms
+141 silly ADD node_modules/mime-types
+142 silly ADD node_modules/mime-db
+143 silly ADD node_modules/mime
+144 silly ADD node_modules/methods
+145 silly ADD node_modules/merge-descriptors
+146 silly ADD node_modules/media-typer
+147 silly ADD node_modules/math-intrinsics
+148 silly ADD node_modules/lru.min
+149 silly ADD node_modules/long
+150 silly ADD node_modules/is-property
+151 silly ADD node_modules/ipaddr.js
+152 silly ADD node_modules/inherits
+153 silly ADD node_modules/iconv-lite
+154 silly ADD node_modules/http-errors
+155 silly ADD node_modules/helmet
+156 silly ADD node_modules/hasown
+157 silly ADD node_modules/has-symbols
+158 silly ADD node_modules/gopd
+159 silly ADD node_modules/get-proto
+160 silly ADD node_modules/get-intrinsic
+161 silly ADD node_modules/generate-function
+162 silly ADD node_modules/function-bind
+163 silly ADD node_modules/fresh
+164 silly ADD node_modules/forwarded
+165 silly ADD node_modules/finalhandler
+166 silly ADD node_modules/express
+167 silly ADD node_modules/etag
+168 silly ADD node_modules/escape-html
+169 silly ADD node_modules/es-object-atoms
+170 silly ADD node_modules/es-errors
+171 silly ADD node_modules/es-define-property
+172 silly ADD node_modules/encodeurl
+173 silly ADD node_modules/ee-first
+174 silly ADD node_modules/dunder-proto
+175 silly ADD node_modules/dotenv
+176 silly ADD node_modules/destroy
+177 silly ADD node_modules/depd
+178 silly ADD node_modules/denque
+179 silly ADD node_modules/debug
+180 silly ADD node_modules/cors
+181 silly ADD node_modules/cookie-signature
+182 silly ADD node_modules/cookie
+183 silly ADD node_modules/content-type
+184 silly ADD node_modules/content-disposition
+185 silly ADD node_modules/call-bound
+186 silly ADD node_modules/call-bind-apply-helpers
+187 silly ADD node_modules/bytes
+188 silly ADD node_modules/body-parser
+189 silly ADD node_modules/aws-ssl-profiles
+190 silly ADD node_modules/array-flatten
+191 silly ADD node_modules/accepts
+192 silly ADD node_modules/@scarf/scarf
+193 warn install-scripts 1 package had install scripts blocked because they are not covered by allowScripts:
+193 warn install-scripts   @scarf/scarf@1.4.0 (postinstall: node ./report.js)
+193 warn install-scripts
+193 warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+194 verbose cwd C:\Users\DAMN\Downloads\interfacesdb-backend-poo-data-openapi\interfacesdb-backend
+195 verbose os Windows_NT 10.0.26300
+196 verbose node v24.19.0
+197 verbose npm  v12.0.1
+198 verbose exit 0
+199 info ok
