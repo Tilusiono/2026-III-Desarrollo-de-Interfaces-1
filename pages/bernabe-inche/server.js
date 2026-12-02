@@ -26,7 +26,6 @@ app.get('/tema2', (req, res) => {
   res.sendFile(path.join(publicPath, 'pages/tema2.html'));
 });
 
-//METODOS HTTP GET,POST,PUT,DELETE,PATCH,QUERY,INFO
 app.get('/DEMOPRUEBA', (req, res) => {
   res.sendFile(path.join(publicPath, 'docs/demo.html'));
 });
