@@ -1,0 +1,32 @@
+<fieldset class="row g-3">
+  <label class="col-md-6 form-label">Categoría
+    <select class="form-select" name="FK_CAT" required>
+      <option value="">Seleccionar</option>
+      <% for (const c of categorias) { if (c.ACTIVO == 1 || c.CAT == registro.FK_CAT) { %>
+        <option value="<%= c.CAT %>" <%= c.CAT == registro.FK_CAT ? 'selected' : '' %>><%= c.DESCRIPCION %></option>
+      <% }} %>
+    </select>
+  </label>
+  <label class="col-md-6 form-label">Nombre
+    <input class="form-control" name="NOM" type="text" value="<%= registro.NOM ?? '' %>" required maxlength="100">
+  </label>
+  <label class="col-md-6 form-label">Precio
+    <input class="form-control" name="PREC" type="number" value="<%= registro.PREC ?? '' %>" required min="0" step="0.01">
+  </label>
+  <label class="col-md-6 form-label">Stock
+    <input class="form-control" name="STOCK" type="number" value="<%= registro.STOCK ?? 0 %>" required min="0" step="1">
+  </label>
+  <label class="col-md-6 form-label">Descripción
+    <textarea class="form-control" name="DESCRIPCION" maxlength="500"><%= registro.DESCRIPCION ?? '' %></textarea>
+  </label>
+  <label class="col-md-6 form-label">Peso (kg)
+    <input class="form-control" name="PESO_KG" type="number" value="<%= registro.PESO_KG ?? '' %>" min="0" step="any">
+  </label>
+  <label class="col-md-6 form-label">Calificación
+    <input class="form-control" name="CALIFICACION" type="number" value="<%= registro.CALIFICACION ?? '' %>" min="0" max="5" step="any">
+  </label>
+  <label class="col-md-6 form-label">URL de foto
+    <input class="form-control" name="FOTO_URL" type="text" value="<%= registro.FOTO_URL ?? '' %>" maxlength="500">
+  </label>
+  <label class="form-check ms-3"><input class="form-check-input" name="ACTIVO" type="checkbox" <%= !editar || registro.ACTIVO == 1 ? 'checked' : '' %>> Activo</label>
+</fieldset>

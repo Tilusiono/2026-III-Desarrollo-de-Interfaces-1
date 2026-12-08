@@ -1,0 +1,60 @@
+<main class="col-12 col-lg-10 content-area py-4 px-3 px-xl-4">
+  <%- include('../../components/navbar', { title }) %>
+  <header class="page-heading mb-4">
+<h1><%= title %></h1>
+</header>
+  <%- include('../../components/avisos') %>
+  <section class="card toolbar-card mb-4" aria-label="Acciones de ventas">
+<section class="card-body d-flex flex-wrap gap-2">
+<button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#crearVentaModal" >Nueva venta</button>
+<button class="btn btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#busquedaVentaModal" >Búsqueda</button>
+<a class="btn btn-light" href="/ventas">Limpiar filtros</a>
+</section>
+</section>
+  <section class="card table-card">
+<header class="card-header">
+<h2 class="h5 mb-0">Listado</h2>
+</header>
+<section class="table-responsive">
+<table class="table table-hover align-middle mb-0">
+    <thead>
+<tr>
+<th scope="col">ID</th>
+<th scope="col">Fecha</th>
+<th scope="col">Cliente</th>
+<th scope="col">Cajero</th>
+<th scope="col">Operador</th>
+<th scope="col">Total</th>
+<th scope="col">Estado</th>
+<th scope="col">Acciones</th>
+</tr>
+</thead>
+    <tbody>
+      <% ventas.forEach(venta => { const activo = venta.ACTIVO == 1; %>
+      <tr>
+<td><%= venta.PK_ID_VENTA %></td>
+<td><%= String(venta.FECHA || '').slice(0,10) %></td>
+<td><%= venta.CLIENTE %></td>
+<td><%= venta.CAJERO %></td>
+<td><%= venta.OPERADOR_NOMBRE || '—' %></td>
+<td><%= venta.TOTAL %></td>
+<td><%= venta.ESTADO %></td>
+<td>
+<section class="d-flex flex-wrap gap-1">
+<a class="btn btn-sm btn-outline-primary" href="/ventas/<%= venta.PK_ID_VENTA %>">Ver</a><% if (venta.ESTADO === 'REGISTRADA') { %><button class="btn btn-sm btn-outline-danger" type="button" data-bs-toggle="modal" data-bs-target="#anularVenta<%= venta.PK_ID_VENTA %>" >Anular</button><% } %></section>
+</td>
+</tr>
+      <% }); %>
+      <% if (!ventas.length) { %><tr>
+<td colspan="8" class="text-center py-4">No se encontraron registros.</td>
+</tr><% } %>
+    </tbody>
+</table>
+</section>
+</section>
+  <%- include('../../components/modal', { id: 'busquedaVentaModal', titulo: 'Búsqueda', metodo: 'GET', accion: '/ventas', boton: 'Buscar', contenido: include('busqueda') }) %>
+  <%- include('../../components/modal', { id: 'crearVentaModal', titulo: 'Registrar venta', metodo: 'POST', accion: '/ventas', boton: 'Registrar venta', contenido: include('formulario'), venta: true }) %>
+<% ventas.filter(v => v.ESTADO === 'REGISTRADA').forEach(venta => { %>
+  <%- include('../../components/modal', { id: 'anularVenta' + venta.PK_ID_VENTA, titulo: 'Confirmar anulación', metodo: 'PATCH', accion: '/ventas/' + venta.PK_ID_VENTA + '/anular', boton: 'Anular', contenido: include('../../components/confirmar', { mensaje: '¿Anular la venta #' + venta.PK_ID_VENTA + '? Se repondrá el stock.' }) }) %>
+<% }); %>
+</main>

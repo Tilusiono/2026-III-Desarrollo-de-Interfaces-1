@@ -1,0 +1,6 @@
+<% if (typeof success !== 'undefined' && success) { %>
+  <p class="alert alert-success" role="status"><%= success %></p>
+<% } %>
+<% if (typeof error !== 'undefined' && error) { %>
+  <p class="alert alert-danger" role="alert"><%= error %></p>
+<% } %>

@@ -1,0 +1,37 @@
+<main class="col-12 col-lg-10 content-area py-4 px-3 px-xl-4">
+  <header class="page-heading mb-4"><h1><%= title %></h1></header>
+  <%- include('../../components/avisos') %>
+  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#crearCategoria">Nuevo categoría</button>
+  <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#buscarCategoria">Búsqueda</button>
+  <a class="btn btn-light" href="/categorias">Limpiar</a>
+  <section class="table-responsive card mt-3">
+    <table class="table table-hover align-middle mb-0">
+      <thead><tr><th>Código</th><th>Descripción</th><th>Estado</th><th>Acciones</th></tr></thead>
+      <tbody>
+      <% for (const registro of categorias) { %>
+        <tr>
+          <td><%= registro.CAT ?? '' %></td>
+          <td><%= registro.DESCRIPCION ?? '' %></td>
+          <td><%= registro.ACTIVO == 1 ? 'Activo' : 'Inactivo' %></td>
+          <td class="d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#editarCategoria<%= registro.CAT %>">Editar</button>
+            <form method="post" action="/categorias/<%= registro.CAT %>/estado">
+              <input type="hidden" name="_method" value="PATCH">
+              <input type="hidden" name="ACTIVO" value="<%= registro.ACTIVO == 1 ? 'false' : 'true' %>">
+              <button class="btn btn-sm btn-outline-warning">Cambiar estado</button>
+            </form>
+            <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#eliminarCategoria<%= registro.CAT %>">Eliminar</button>
+          </td>
+        </tr>
+      <% } %>
+      <% if (!categorias.length) { %><tr><td colspan="4">Sin registros</td></tr><% } %>
+      </tbody>
+    </table>
+  </section>
+  <%- include('../../components/modal', { id: 'crearCategoria', titulo: 'Nuevo categoría', metodo: 'POST', accion: '/categorias', boton: 'Guardar', contenido: include('formulario', { registro: {}, editar: false }) }) %>
+  <%- include('../../components/modal', { id: 'buscarCategoria', titulo: 'Búsqueda', metodo: 'GET', accion: '/categorias', boton: 'Buscar', contenido: include('busqueda') }) %>
+  <% for (const registro of categorias) { %>
+    <%- include('../../components/modal', { id: 'editarCategoria' + registro.CAT, titulo: 'Editar categoría', metodo: 'PUT', accion: '/categorias/' + registro.CAT, boton: 'Guardar', contenido: include('formulario', { registro, editar: true }) }) %>
+    <%- include('../../components/modal', { id: 'eliminarCategoria' + registro.CAT, titulo: 'Confirmar eliminación', metodo: 'DELETE', accion: '/categorias/' + registro.CAT, boton: 'Eliminar', contenido: include('../../components/confirmar', { mensaje: '¿Eliminar ' + registro.DESCRIPCION + '?' }) }) %>
+  <% } %>
+</main>

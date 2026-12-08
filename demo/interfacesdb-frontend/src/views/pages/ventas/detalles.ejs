@@ -1,0 +1,34 @@
+<main class="col-12 col-lg-10 content-area py-4 px-3 px-xl-4">
+  <header class="page-heading">
+<h1><%= title %></h1>
+<a href="/ventas" class="btn btn-light">Volver a ventas</a>
+</header>
+  <% if (error) { %><section class="alert alert-danger" role="alert"><%= error %></section><% } %>
+  <section class="card table-card">
+<section class="table-responsive">
+<table class="table align-middle mb-0">
+    <thead>
+<tr>
+<th>Producto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+<th>Descuento</th>
+<th>Importe</th>
+<th>Observación</th>
+</tr>
+</thead>
+    <tbody><% detalles.forEach(d => { %><tr>
+<td><%= d.ID_PRO %> — <%= d.PRODUCTO %></td>
+<td><%= d.CANTIDAD %></td>
+<td><%= d.PRECIO %></td>
+<td><%= d.DESCUENTO %></td>
+<td><%= d.IMPORTE %></td>
+<td><%= d.OBSERVACION ?? '' %></td>
+</tr><% }); %>
+    <% if (!detalles.length) { %><tr>
+<td colspan="6">Sin detalles.</td>
+</tr><% } %></tbody>
+  </table>
+</section>
+</section>
+</main>

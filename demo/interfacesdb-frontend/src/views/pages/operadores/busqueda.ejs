@@ -1,0 +1,11 @@
+<fieldset class="row g-3">
+  <label class="col-md-6">Nombre<input class="form-control" name="nombre" value="<%= filtros.nombre ?? '' %>"></label>
+  <label class="col-md-6">Código<input class="form-control" name="codigo" value="<%= filtros.codigo ?? '' %>"></label>
+  <label class="col-md-6">Estado<select class="form-select" name="activo">
+    <option value="">Todos</option>
+    <option value="true" <%= filtros.activo === 'true' ? 'selected' : '' %>>Activos</option>
+    <option value="false" <%= filtros.activo === 'false' ? 'selected' : '' %>>Inactivos</option>
+  </select></label>
+  <label class="col-md-6">Página<input class="form-control" type="number" name="pagina" min="1" value="<%= filtros.pagina || 1 %>"></label>
+  <label class="col-md-6">Límite<input class="form-control" type="number" name="limite" min="1" max="100" value="<%= filtros.limite || 20 %>"></label>
+</fieldset>

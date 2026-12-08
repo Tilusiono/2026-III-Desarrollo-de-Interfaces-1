@@ -1,0 +1,40 @@
+<main class="col-12 col-lg-10 content-area py-4 px-3 px-xl-4">
+  <header class="page-heading mb-4"><h1><%= title %></h1></header>
+  <%- include('../../components/avisos') %>
+  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#crearProducto">Nuevo producto</button>
+  <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#buscarProducto">Búsqueda</button>
+  <a class="btn btn-light" href="/productos">Limpiar</a>
+  <section class="table-responsive card mt-3">
+    <table class="table table-hover align-middle mb-0">
+      <thead><tr><th>ID</th><th>Nombre</th><th>Categoría</th><th>Precio</th><th>Stock</th><th>Estado</th><th>Acciones</th></tr></thead>
+      <tbody>
+      <% for (const registro of productos) { %>
+        <tr>
+          <td><%= registro.PK_PRO ?? '' %></td>
+          <td><%= registro.NOM ?? '' %></td>
+          <td><%= registro.CATEGORIA_DESCRIPCION ?? '' %></td>
+          <td><%= registro.PREC ?? '' %></td>
+          <td><%= registro.STOCK ?? '' %></td>
+          <td><%= registro.ACTIVO == 1 ? 'Activo' : 'Inactivo' %></td>
+          <td class="d-flex flex-wrap gap-1">
+            <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#editarProducto<%= registro.PK_PRO %>">Editar</button>
+            <form method="post" action="/productos/<%= registro.PK_PRO %>/estado">
+              <input type="hidden" name="_method" value="PATCH">
+              <input type="hidden" name="ACTIVO" value="<%= registro.ACTIVO == 1 ? 'false' : 'true' %>">
+              <button class="btn btn-sm btn-outline-warning">Cambiar estado</button>
+            </form>
+            <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#eliminarProducto<%= registro.PK_PRO %>">Eliminar</button>
+          </td>
+        </tr>
+      <% } %>
+      <% if (!productos.length) { %><tr><td colspan="7">Sin registros</td></tr><% } %>
+      </tbody>
+    </table>
+  </section>
+  <%- include('../../components/modal', { id: 'crearProducto', titulo: 'Nuevo producto', metodo: 'POST', accion: '/productos', boton: 'Guardar', contenido: include('formulario', { registro: {}, editar: false }) }) %>
+  <%- include('../../components/modal', { id: 'buscarProducto', titulo: 'Búsqueda', metodo: 'GET', accion: '/productos', boton: 'Buscar', contenido: include('busqueda') }) %>
+  <% for (const registro of productos) { %>
+    <%- include('../../components/modal', { id: 'editarProducto' + registro.PK_PRO, titulo: 'Editar producto', metodo: 'PUT', accion: '/productos/' + registro.PK_PRO, boton: 'Guardar', contenido: include('formulario', { registro, editar: true }) }) %>
+    <%- include('../../components/modal', { id: 'eliminarProducto' + registro.PK_PRO, titulo: 'Confirmar eliminación', metodo: 'DELETE', accion: '/productos/' + registro.PK_PRO, boton: 'Eliminar', contenido: include('../../components/confirmar', { mensaje: '¿Eliminar ' + registro.NOM + '?' }) }) %>
+  <% } %>
+</main>

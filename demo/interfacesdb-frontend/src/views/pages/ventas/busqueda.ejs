@@ -1,0 +1,18 @@
+<fieldset class="row g-3 border-0 p-0">
+<legend class="visually-hidden">Filtros</legend>
+<label class="col-12 col-md-6 form-label">ID cliente<input class="form-control" type="number" name="cliente" value="<%= filtros.cliente ?? '' %>" min="1" step="1">
+</label>
+<label class="col-12 col-md-6 form-label">ID cajero<input class="form-control" type="number" name="cajero" value="<%= filtros.cajero ?? '' %>" min="1" step="1">
+</label>
+<label class="col-12 col-md-6 form-label">ID operador<input class="form-control" type="number" name="operador" value="<%= filtros.operador ?? '' %>" min="1" step="1">
+</label>
+<label class="col-md-6 form-label">Estado<select class="form-select" name="estado"><option value="">Todos</option><% ['REGISTRADA','ANULADA'].forEach(e => { %><option <%= filtros.estado === e ? 'selected' : '' %>><%= e %></option><% }); %></select>
+</label>
+<label class="col-12 col-md-6 form-label">Desde<input class="form-control" type="date" name="desde" value="<%= filtros.desde ?? '' %>" >
+</label>
+<label class="col-12 col-md-6 form-label">Hasta<input class="form-control" type="date" name="hasta" value="<%= filtros.hasta ?? '' %>" >
+</label>
+<label class="col-12 col-md-6 form-label">Registros por página<input class="form-control" type="number" name="limite" value="<%= filtros.limite || 20 %>" min="1" max="100" step="1">
+</label>
+<input type="hidden" name="pagina" value="1">
+</fieldset>

@@ -1,0 +1,32 @@
+<label class="form-label">Operador<select name="ID_OPERADOR" class="form-select" data-plan-operador required><option value="">Seleccionar</option><% operadores.forEach(o => { %><option value="<%= o.ID_OPERADOR %>" data-codigo="<%= o.CODIGO %>"><%= o.NOMBRE %></option><% }); %></select>
+</label>
+<label class="col-12 col-md-6 form-label">Nombre del ítem<input class="form-control" type="text" name="NOMBRE" value="" required minlength="2" maxlength="100">
+</label>
+<fieldset class="row g-3 border rounded p-2 mt-2" data-plan-codigo="movistar" hidden disabled>
+<legend class="h6">Datos de movistar</legend>
+<label class="col-12 col-md-6 form-label">Plan<input class="form-control" type="text" name="PLAN" value="" required minlength="2" maxlength="80">
+</label>
+<label class="col-12 col-md-6 form-label">Descuento fijo<input class="form-control" type="number" name="DESCUENTO_FIJO" value="" required min="0" step="0.01">
+</label>
+</fieldset>
+<fieldset class="row g-3 border rounded p-2 mt-2" data-plan-codigo="claro" hidden disabled>
+<legend class="h6">Datos de claro</legend>
+<label class="col-12 col-md-6 form-label">Paquete<input class="form-control" type="text" name="PAQUETE" value="" required minlength="2" maxlength="80">
+</label>
+<label class="col-12 col-md-6 form-label">Porcentaje de descuento<input class="form-control" type="number" name="PORCENTAJE_DESCUENTO" value="" required min="0" max="100" step="1">
+</label>
+</fieldset>
+<fieldset class="row g-3 border rounded p-2 mt-2" data-plan-codigo="entel" hidden disabled>
+<legend class="h6">Datos de entel</legend>
+<label class="col-12 col-md-6 form-label">Meses de garantía<input class="form-control" type="number" name="MESES_GARANTIA" value="" required min="1" max="36" step="1">
+</label>
+<label class="col-12 col-md-6 form-label">Costo de garantía<input class="form-control" type="number" name="COSTO_GARANTIA" value="" required min="0" step="0.01">
+</label>
+</fieldset>
+<fieldset class="row g-3 border rounded p-2 mt-2" data-plan-codigo="bitel" hidden disabled>
+<legend class="h6">Datos de bitel</legend>
+<label class="col-12 col-md-6 form-label">GB de bono<input class="form-control" type="number" name="GB_BONO" value="" required min="1" max="1000" step="1">
+</label>
+<label class="col-12 col-md-6 form-label">Costo de activación<input class="form-control" type="number" name="COSTO_ACTIVACION" value="" required min="0" step="0.01">
+</label>
+</fieldset>

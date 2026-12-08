@@ -1,0 +1,71 @@
+<main class="col-12 col-lg-10 content-area py-4 px-3 px-xl-4">
+  <header class="page-heading mb-4">
+    <h1>
+      <%= title %>
+    </h1>
+  </header>
+  <%- include('../../components/avisos') %>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#crearOperador">Nuevo operador</button>
+    <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#buscarOperador">Búsqueda</button>
+    <a class="btn btn-light" href="/operadores">Limpiar</a>
+    <section class="table-responsive card mt-3">
+      <table class="table table-hover align-middle mb-0">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Código</th>
+            <th>Nombre</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% for (const registro of operadores) { %>
+            <tr>
+              <td>
+                <%= registro.ID_OPERADOR ?? '' %>
+              </td>
+              <td>
+                <%= registro.CODIGO ?? '' %>
+              </td>
+              <td>
+                <%= registro.NOMBRE ?? '' %>
+              </td>
+              <td>
+                <%= registro.ACTIVO==1 ? 'Activo' : 'Inactivo' %>
+              </td>
+              <td class="d-flex flex-wrap gap-1">
+                <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal"
+                  data-bs-target="#editarOperador<%= registro.ID_OPERADOR %>">Editar</button>
+                <form method="post" action="/operadores/<%= registro.ID_OPERADOR %>/estado">
+                  <input type="hidden" name="_method" value="PATCH">
+                  <input type="hidden" name="ACTIVO" value="<%= registro.ACTIVO == 1 ? 'false' : 'true' %>">
+                  <button class="btn btn-sm btn-outline-warning">Cambiar estado</button>
+                </form>
+                <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal"
+                  data-bs-target="#eliminarOperador<%= registro.ID_OPERADOR %>">Eliminar</button>
+              </td>
+            </tr>
+            <% } %>
+              <% if (!operadores.length) { %>
+                <tr>
+                  <td colspan="5">Sin registros</td>
+                </tr>
+                <% } %>
+        </tbody>
+      </table>
+    </section>
+    <%- include('../../components/modal', { id: 'crearOperador' , titulo: 'Nuevo operador' , metodo: 'POST' ,
+      accion: '/operadores' , boton: 'Guardar' , contenido: include('formulario', { registro: {}, editar: false }) }) %>
+      <%- include('../../components/modal', { id: 'buscarOperador' , titulo: 'Búsqueda' , metodo: 'GET' ,
+        accion: '/operadores' , boton: 'Buscar' , contenido: include('busqueda') }) %>
+        <% for (const registro of operadores) { %>
+          <%- include('../../components/modal', { id: 'editarOperador' + registro.ID_OPERADOR, titulo: 'Editar operador'
+            , metodo: 'PUT' , accion: '/operadores/' + registro.ID_OPERADOR, boton: 'Guardar' , contenido:
+            include('formulario', { registro, editar: true }) }) %>
+            <%- include('../../components/modal', { id: 'eliminarOperador' + registro.ID_OPERADOR,
+              titulo: 'Confirmar eliminación' , metodo: 'DELETE' , accion: '/operadores/' + registro.ID_OPERADOR,
+              boton: 'Eliminar' , contenido: include('../../components/confirmar', { mensaje: '¿Eliminar ' +
+              registro.NOMBRE + '?' }) }) %>
+              <% } %>
+</main>

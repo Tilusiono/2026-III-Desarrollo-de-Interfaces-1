@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sistema de administración InterfacesDB">
+  <title><%= title %> | InterfacesDB</title>
+  <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <%- include('../components/header', { active }) %>
+  <section class="container-fluid app-shell">
+    <section class="row g-0 app-layout-row">
+      <input class="sidebar-toggle-state" type="checkbox" id="sidebarToggle" aria-label="Minimizar o expandir el menú lateral">
+      <%- include('../components/sidebar', { active }) %>
+      <%- body %>
+    </section>
+  </section>
+  <%- include('../components/footer') %>
+  <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="/ui/interacciones.js"></script>
+</body>
+</html>

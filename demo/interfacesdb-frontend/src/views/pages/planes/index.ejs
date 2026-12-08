@@ -1,0 +1,60 @@
+<main class="col-12 col-lg-10 content-area py-4 px-3 px-xl-4">
+  <%- include('../../components/navbar', { title }) %>
+  <header class="page-heading mb-4">
+<h1><%= title %></h1>
+</header>
+  <%- include('../../components/avisos') %>
+  <section class="card toolbar-card mb-4" aria-label="Acciones de planes">
+<section class="card-body d-flex flex-wrap gap-2">
+<button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#crearPlanModal" >Nuevo plan</button>
+<button class="btn btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#busquedaPlanModal" >Búsqueda</button>
+<a class="btn btn-light" href="/planes">Limpiar filtros</a>
+</section>
+</section>
+  <section class="card table-card">
+<header class="card-header">
+<h2 class="h5 mb-0">Listado</h2>
+</header>
+<section class="table-responsive">
+<table class="table table-hover align-middle mb-0">
+    <thead>
+<tr>
+<th scope="col">ID</th>
+<th scope="col">Nombre</th>
+<th scope="col">Operador</th>
+<th scope="col">Tipo</th>
+<th scope="col">Estado</th>
+<th scope="col">Detalle</th>
+<th scope="col">Acciones</th>
+</tr>
+</thead>
+    <tbody>
+      <% planes.forEach(plan => { const activo = plan.ACTIVO == 1; %>
+      <tr>
+<td><%= plan.ID_ITEM %></td>
+<td><%= plan.NOMBRE %></td>
+<td><%= plan.OPERADOR %></td>
+<td><%= plan.CODIGO_OPERADOR %></td>
+<td><%= activo ? 'Activo' : 'Inactivo' %></td>
+<td><%= plan.detalle || 'Sin datos especializados' %></td>
+<td>
+<section class="d-flex flex-wrap gap-1">
+<form method="post" action="/planes/<%= plan.ID_ITEM %>/estado">
+<input type="hidden" name="_method" value="PATCH">
+<input type="hidden" name="ACTIVO" value="<%= activo ? 'false' : 'true' %>">
+<button type="submit" class="btn btn-sm <%= activo ? 'btn-outline-warning' : 'btn-outline-success' %>"><%= activo ? 'Desactivar' : 'Activar' %></button>
+</form>
+</section>
+</td>
+</tr>
+      <% }); %>
+      <% if (!planes.length) { %><tr>
+<td colspan="7" class="text-center py-4">No se encontraron registros.</td>
+</tr><% } %>
+    </tbody>
+</table>
+</section>
+</section>
+  <%- include('../../components/modal', { id: 'busquedaPlanModal', titulo: 'Búsqueda', metodo: 'GET', accion: '/planes', boton: 'Buscar', contenido: include('busqueda') }) %>
+  <%- include('../../components/modal', { id: 'crearPlanModal', titulo: 'Registrar ítem de operador', metodo: 'POST', accion: '/planes', boton: 'Guardar', contenido: include('formulario') }) %>
+</main>

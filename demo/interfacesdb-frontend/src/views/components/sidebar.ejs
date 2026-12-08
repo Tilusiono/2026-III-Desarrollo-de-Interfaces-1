@@ -1,0 +1,55 @@
+<aside class="col-12 col-lg-2 sidebar" aria-label="Menú de módulos">
+  <header class="sidebar-header">
+    <h2 class="sidebar-heading">MÓDULOS</h2>
+    <label class="sidebar-toggle-button" for="sidebarToggle" title="Minimizar o expandir menú" aria-label="Minimizar o expandir menú">
+      <span class="sidebar-toggle-collapse" aria-hidden="true">‹</span>
+      <span class="sidebar-toggle-expand" aria-hidden="true">›</span>
+    </label>
+  </header>
+  <nav class="nav flex-column" id="sidebarNavigation" aria-label="Módulos del sistema">
+    <a class="nav-link <%= active === 'dashboard' ? 'active' : '' %>" href="/" title="Panel principal" <%= active === 'dashboard' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">⌂</span>
+      <span class="sidebar-label">Panel principal</span>
+    </a>
+    <a class="nav-link <%= active === 'usuarios' ? 'active' : '' %>" href="/usuarios" title="Usuarios" <%= active === 'usuarios' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">♙</span>
+      <span class="sidebar-label">Usuarios</span>
+    </a>
+    <a class="nav-link <%= active === 'categorias' ? 'active' : '' %>" href="/categorias" title="Categorías" <%= active === 'categorias' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">▦</span>
+      <span class="sidebar-label">Categorías</span>
+    </a>
+    <a class="nav-link <%= active === 'productos' ? 'active' : '' %>" href="/productos" title="Productos" <%= active === 'productos' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">P</span>
+      <span class="sidebar-label">Productos</span>
+    </a>
+    <a class="nav-link <%= active === 'operadores' ? 'active' : '' %>" href="/operadores" title="Operadores" <%= active === 'operadores' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">O</span>
+      <span class="sidebar-label">Operadores</span>
+    </a>
+    <a class="nav-link <%= active === 'planes' ? 'active' : '' %>" href="/planes" title="Planes" <%= active === 'planes' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">P</span>
+      <span class="sidebar-label">Planes</span>
+    </a>
+    <a class="nav-link <%= active === 'movistar' ? 'active' : '' %>" href="/movistar" title="Movistar" <%= active === 'movistar' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">M</span>
+      <span class="sidebar-label">Movistar</span>
+    </a>
+    <a class="nav-link <%= active === 'claro' ? 'active' : '' %>" href="/claro" title="Claro" <%= active === 'claro' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">C</span>
+      <span class="sidebar-label">Claro</span>
+    </a>
+    <a class="nav-link <%= active === 'entel' ? 'active' : '' %>" href="/entel" title="Entel" <%= active === 'entel' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">E</span>
+      <span class="sidebar-label">Entel</span>
+    </a>
+    <a class="nav-link <%= active === 'bitel' ? 'active' : '' %>" href="/bitel" title="Bitel" <%= active === 'bitel' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">B</span>
+      <span class="sidebar-label">Bitel</span>
+    </a>
+    <a class="nav-link <%= active === 'ventas' ? 'active' : '' %>" href="/ventas" title="Ventas" <%= active === 'ventas' ? 'aria-current="page"' : '' %>>
+      <span class="sidebar-icon" aria-hidden="true">V</span>
+      <span class="sidebar-label">Ventas</span>
+    </a>
+  </nav>
+</aside>

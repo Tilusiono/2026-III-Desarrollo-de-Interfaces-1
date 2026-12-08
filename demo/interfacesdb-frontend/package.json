@@ -1,0 +1,19 @@
+{
+  "name": "interfacesdb-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "file:libs/dotenv-16.4.7.tgz",
+    "express": "file:libs/express-4.21.2.tgz",
+    "ejs": "^3.1.10",
+    "express-ejs-layouts": "^2.5.1",
+    "bootstrap": "^5.3.3",
+    "method-override": "^3.0.0"
+  }
+}

@@ -1,0 +1,15 @@
+<fieldset class="row g-3">
+  <label class="col-md-6 form-label">Nombre
+    <input class="form-control" name="NOM" type="text" value="<%= registro.NOM ?? '' %>" required maxlength="100">
+  </label>
+  <label class="col-md-6 form-label">Apellido
+    <input class="form-control" name="APE" type="text" value="<%= registro.APE ?? '' %>" required maxlength="100">
+  </label>
+  <label class="col-md-6 form-label">Correo
+    <input class="form-control" name="CORREO" type="email" value="<%= registro.CORREO ?? '' %>" required maxlength="150">
+  </label>
+  <label class="col-md-6 form-label">Fecha de nacimiento
+    <input class="form-control" name="FECHA_NACIMIENTO" type="date" value="<%= String(registro.FECHA_NACIMIENTO ?? '').slice(0, 10) %>" >
+  </label>
+  <label class="form-check ms-3"><input class="form-check-input" name="ACTIVO" type="checkbox" <%= !editar || registro.ACTIVO == 1 ? 'checked' : '' %>> Activo</label>
+</fieldset>

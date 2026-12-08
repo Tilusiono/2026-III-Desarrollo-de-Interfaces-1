@@ -1,0 +1,49 @@
+<main class="col-12 col-lg-10 content-area py-4 px-3 px-xl-4">
+  <%- include('../../components/navbar', { title }) %>
+  <header class="page-heading mb-4">
+<h1><%= title %></h1>
+<a class="btn btn-light" href="/ventas">Volver a ventas</a>
+<a class="btn btn-outline-primary" href="/ventas/detalles/<%= venta.PK_ID_VENTA %>">Consultar líneas</a>
+</header>
+  <section class="card mb-4">
+<header class="card-header">
+<h2 class="h5 mb-0">Cabecera</h2>
+</header>
+<section class="card-body"><dl class="row">
+    <% [['Cliente (ID)',venta.FK_COD_CLIENTE],['Cajero (ID)',venta.FK_COD_CAJERO],['Fecha',String(venta.FECHA || '').slice(0,10)],['Hora',venta.HORA],['Estado',venta.ESTADO],['Subtotal',venta.SUBTOTAL],['Descuento',venta.DESCUENTO],['Cargo operador',venta.CARGO_OPERADOR],['Impuesto',venta.IMPUESTO],['Total',venta.TOTAL],['Observación',venta.OBSERVACION]].forEach(([k,v]) => { %><dt class="col-sm-4"><%= k %></dt><dd class="col-sm-8"><%= v ?? '—' %></dd><% }); %>
+  </dl>
+</section>
+</section>
+  <section class="card table-card">
+<header class="card-header">
+<h2 class="h5 mb-0">Líneas de venta</h2>
+</header>
+<section class="table-responsive">
+<table class="table table-hover align-middle mb-0">
+<thead>
+<tr>
+<th>Producto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+<th>Descuento</th>
+<th>Importe</th>
+<th>Observación</th>
+</tr>
+</thead>
+<tbody>
+  <% (venta.detalles || []).forEach(d => { %><tr>
+<td><%= d.ID_PRO %> — <%= d.PRODUCTO %></td>
+<td><%= d.CANTIDAD %></td>
+<td><%= d.PRECIO %></td>
+<td><%= d.DESCUENTO %></td>
+<td><%= d.IMPORTE %></td>
+<td><%= d.OBSERVACION ?? '' %></td>
+</tr><% }); %>
+  <% if (!(venta.detalles || []).length) { %><tr>
+<td colspan="6">Sin detalles.</td>
+</tr><% } %>
+  </tbody>
+</table>
+</section>
+</section>
+</main>

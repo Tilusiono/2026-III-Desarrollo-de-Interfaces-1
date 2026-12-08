@@ -1,0 +1,22 @@
+<fieldset class="row g-3">
+<legend class="h6">Cabecera</legend>
+<label class="col-md-6 form-label">Cliente<select name="FK_COD_CLIENTE" class="form-select" required><option value="">Seleccionar</option><% usuarios.forEach(u => { %> <option value="<%= u.PK_COD_USU %>"><%= u.NOM %> <%= u.APE %></option><% }); %></select>
+</label>
+<label class="col-md-6 form-label">Cajero<select name="FK_COD_CAJERO" class="form-select" required><option value="">Seleccionar</option><% usuarios.forEach(u => { %> <option value="<%= u.PK_COD_USU %>"><%= u.NOM %> <%= u.APE %></option><% }); %></select>
+</label>
+<label class="col-md-6 form-label">Operador<select name="ID_OPERADOR" class="form-select" data-venta-operador><option value="">Sin operador</option><% operadores.forEach(o => { %><option value="<%= o.ID_OPERADOR %>"><%= o.NOMBRE %></option><% }); %></select>
+</label>
+<label class="col-md-6 form-label">Ítem<select name="ID_ITEM_OPERADOR" class="form-select" data-venta-item disabled><option value="">Seleccionar</option><% planes.forEach(p => { %><option value="<%= p.ID_ITEM %>" data-operador="<%= p.ID_OPERADOR %>"><%= p.NOMBRE %></option><% }); %></select>
+</label>
+<label class="col-12 col-md-6 form-label">Tasa de impuesto (%)<input class="form-control" type="number" name="TASA_IMPUESTO" value="18" min="0" max="100" step="0.01" required>
+</label>
+<label class="col-12 col-md-6 form-label">Observación<input class="form-control" type="text" name="OBSERVACION" value="" maxlength="500">
+</label>
+</fieldset>
+<section class="mt-3" aria-label="Productos de la venta">
+<h3 class="h6">Carrito de productos</h3>
+<section data-lineas><%- include('linea') %></section>
+<template data-plantilla-linea><%- include('linea') %></template>
+<button class="btn btn-outline-primary" type="button" data-agregar-linea>+ Agregar producto</button>
+<p class="small text-secondary mt-2">El backend valida el stock y calcula el total definitivo.</p>
+</section>

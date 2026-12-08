@@ -1,0 +1,74 @@
+<main class="col-12 col-lg-10 content-area py-4 px-3 px-xl-4">
+  <%- include('../../components/navbar', { title }) %>
+  <header class="page-heading mb-4">
+<h1><%= title %></h1>
+</header>
+  <%- include('../../components/avisos') %>
+  <section class="card toolbar-card mb-4" aria-label="Acciones de Entel">
+<section class="card-body d-flex flex-wrap gap-2">
+<button class="btn btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#busquedaEntelModal" >Búsqueda</button>
+<a class="btn btn-light" href="/entel">Limpiar filtros</a>
+<a class="btn btn-light" href="/planes">Administrar en Planes</a>
+</section>
+</section>
+  <section class="card table-card">
+<header class="card-header">
+<h2 class="h5 mb-0">Listado</h2>
+</header>
+<section class="table-responsive">
+<table class="table table-hover align-middle mb-0">
+    <thead>
+<tr>
+<th scope="col">ID</th>
+<th scope="col">Nombre</th>
+<th scope="col">Meses de garantía</th>
+<th scope="col">Costo de garantía</th>
+<th scope="col">Estado</th>
+</tr>
+</thead>
+    <tbody>
+      <% filas.forEach(fila => { const activo = fila.ACTIVO == 1; %>
+      <tr>
+<td><%= fila.ID_ITEM %></td>
+<td><%= fila.NOMBRE %></td>
+<td><%= fila.MESES_GARANTIA %></td>
+<td><%= fila.COSTO_GARANTIA %></td>
+<td><%= activo ? 'Activo' : 'Inactivo' %></td>
+</tr>
+      <% }); %>
+      <% if (!filas.length) { %><tr>
+<td colspan="5" class="text-center py-4">No se encontraron registros.</td>
+</tr><% } %>
+    </tbody>
+</table>
+</section>
+</section>
+  <section class="modal" id="busquedaEntelModal" tabindex="-1" aria-labelledby="busquedaEntelModalTitulo" aria-hidden="true">
+    <article class="modal-dialog modal-lg modal-dialog-centered">
+<section class="modal-content">
+      <header class="modal-header">
+<h2 class="modal-title h5" id="busquedaEntelModalTitulo">Búsqueda</h2>
+<button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Cerrar">
+</button>
+</header>
+      <form method="get" action="/entel">
+        
+        <section class="modal-body">
+<fieldset class="row g-3 border-0 p-0">
+<legend class="visually-hidden">Filtros</legend>
+<label class="col-12 col-md-6 form-label">Nombre<input class="form-control" type="text" name="nombre" value="<%= filtros.nombre ?? '' %>" >
+</label>
+<label class="col-md-6 form-label">Estado<select name="activo" class="form-select"><option value="">Todos</option><option value="true" <%= filtros.activo === 'true' ? 'selected' : '' %>>Activos</option><option value="false" <%= filtros.activo === 'false' ? 'selected' : '' %>>Inactivos</option>
+</select>
+</label>
+</fieldset>
+</section>
+        <footer class="modal-footer">
+<button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancelar</button>
+<button class="btn btn-primary" type="submit">Buscar</button>
+</footer>
+      </form>
+    </section>
+</article>
+  </section>
+</main>

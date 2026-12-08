@@ -1,0 +1,23 @@
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg container-fluid px-3 px-lg-4" aria-label="Navegación principal">
+    <a class="navbar-brand brand" href="/" aria-label="InterfacesDB, inicio">InterfacesDB</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir navegación">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <section class="collapse navbar-collapse" id="mainNavigation">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link <%= active === 'dashboard' ? 'active' : '' %>" href="/" <%= active === 'dashboard' ? 'aria-current="page"' : '' %>>Inicio</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'usuarios' ? 'active' : '' %>" href="/usuarios" <%= active === 'usuarios' ? 'aria-current="page"' : '' %>>Usuarios</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'categorias' ? 'active' : '' %>" href="/categorias" <%= active === 'categorias' ? 'aria-current="page"' : '' %>>Categorías</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'productos' ? 'active' : '' %>" href="/productos" <%= active === 'productos' ? 'aria-current="page"' : '' %>>Productos</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'operadores' ? 'active' : '' %>" href="/operadores" <%= active === 'operadores' ? 'aria-current="page"' : '' %>>Operadores</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'planes' ? 'active' : '' %>" href="/planes" <%= active === 'planes' ? 'aria-current="page"' : '' %>>Planes</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'movistar' ? 'active' : '' %>" href="/movistar" <%= active === 'movistar' ? 'aria-current="page"' : '' %>>Movistar</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'claro' ? 'active' : '' %>" href="/claro" <%= active === 'claro' ? 'aria-current="page"' : '' %>>Claro</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'entel' ? 'active' : '' %>" href="/entel" <%= active === 'entel' ? 'aria-current="page"' : '' %>>Entel</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'bitel' ? 'active' : '' %>" href="/bitel" <%= active === 'bitel' ? 'aria-current="page"' : '' %>>Bitel</a></li>
+        <li class="nav-item"><a class="nav-link <%= active === 'ventas' ? 'active' : '' %>" href="/ventas" <%= active === 'ventas' ? 'aria-current="page"' : '' %>>Ventas</a></li>
+      </ul>
+    </section>
+  </nav>
+</header>

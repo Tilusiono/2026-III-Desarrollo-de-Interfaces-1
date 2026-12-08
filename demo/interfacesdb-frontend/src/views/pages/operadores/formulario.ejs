@@ -1,0 +1,19 @@
+<fieldset class="row g-3">
+  <% if (!editar) { %>
+    <label class="col-md-6 form-label">Código
+      <select class="form-select" name="CODIGO" required>
+        <% for (const codigo of ['movistar', 'claro' , 'entel' , 'bitel' ]) { %>
+          <option>
+            <%= codigo %>
+          </option>
+          <% } %>
+      </select>
+    </label>
+    <% } %>
+      <label class="col-md-6 form-label">Nombre
+        <input class="form-control" name="NOMBRE" type="text" value="<%= registro.NOMBRE ?? '' %>" required
+          maxlength="60">
+      </label>
+      <label class="form-check ms-3"><input class="form-check-input" name="ACTIVO" type="checkbox" <%=!editar ||
+          registro.ACTIVO==1 ? 'checked' : '' %>> Activo</label>
+</fieldset>

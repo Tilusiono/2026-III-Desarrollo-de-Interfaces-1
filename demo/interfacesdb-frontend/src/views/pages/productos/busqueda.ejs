@@ -1,0 +1,17 @@
+<fieldset class="row g-3">
+  <label class="col-md-6">Nombre<input class="form-control" name="nombre" value="<%= filtros.nombre ?? '' %>"></label>
+  <label class="col-md-6">Categoría<select name="categoria" class="form-select"><option value="">Todas</option>
+    <% for (const c of categorias) { %><option value="<%= c.CAT %>" <%= c.CAT == filtros.categoria ? 'selected' : '' %>><%= c.DESCRIPCION %></option><% } %>
+  </select></label>
+  <label class="col-md-6">Precio mínimo<input class="form-control" name="precioMin" value="<%= filtros.precioMin ?? '' %>" type="number" min="0" step="any"></label>
+  <label class="col-md-6">Precio máximo<input class="form-control" name="precioMax" value="<%= filtros.precioMax ?? '' %>" type="number" min="0" step="any"></label>
+  <label class="col-md-6">Stock mínimo<input class="form-control" name="stockMin" value="<%= filtros.stockMin ?? '' %>" type="number" min="0" step="any"></label>
+  <label class="col-md-6">Stock máximo<input class="form-control" name="stockMax" value="<%= filtros.stockMax ?? '' %>" type="number" min="0" step="any"></label>
+  <label class="col-md-6">Estado<select class="form-select" name="activo">
+    <option value="">Todos</option>
+    <option value="true" <%= filtros.activo === 'true' ? 'selected' : '' %>>Activos</option>
+    <option value="false" <%= filtros.activo === 'false' ? 'selected' : '' %>>Inactivos</option>
+  </select></label>
+  <label class="col-md-6">Página<input class="form-control" type="number" name="pagina" min="1" value="<%= filtros.pagina || 1 %>"></label>
+  <label class="col-md-6">Límite<input class="form-control" type="number" name="limite" min="1" max="100" value="<%= filtros.limite || 20 %>"></label>
+</fieldset>
