@@ -1,0 +1,18 @@
+▶ Administración en Chrome con la API y MySQL
+  ✔ Acceso claro, oscuro y automático con botón de visibilidad y ayuda (974.4096ms)
+  ✔ Búsqueda de participantes, historial y restauración sin convertir ausencias a texto (547.554ms)
+  ✔ Token inválido, entrada autorizada, navegación, búsqueda y paginación (581.2617ms)
+  ✔ Participantes desde el formulario, validación, edición y cambio de estado (738.3793ms)
+  ✔ Eventos y materiales, filtros por categoría, modalidad y estado (734.7678ms)
+  ✔ Inscripciones, cotización, historial, edición y restricciones de eliminación (1814.9379ms)
+  ✔ Móvil, teclado, cierre de sesión y rechazo del token revocado (450.1781ms)
+  ✔ Enlace al portal público y métodos realmente usados por cada módulo (93.3981ms)
+✔ Administración en Chrome con la API y MySQL (6614.1924ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6955.2703

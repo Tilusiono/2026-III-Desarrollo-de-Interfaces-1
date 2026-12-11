@@ -1,0 +1,193 @@
+:root,
+[data-bs-theme="light"] {
+    --eh-navy: #17213b;
+    --eh-fondo: #f5f7fc;
+    --eh-panel: #fff;
+    --eh-suave: #f7f8fe;
+    --eh-seccion: #edf0fa;
+    --eh-linea: #d5ddef;
+    --eh-control: #7887a4;
+    --eh-texto: #17213b;
+    --eh-sec: #526079;
+    --eh-acento: #3730a3;
+    --eh-marca: #efedff;
+    --eh-destello: #e5e4fe;
+    --eh-peligro: #a11228;
+    --eh-peligro-fondo: #fcebee;
+    --eh-exito: #186546;
+    --eh-exito-fondo: #e5f5ed;
+    --eh-sombra: #17213b13;
+    --eh-boton: #4f46e5;
+    --eh-boton-activo: #3730a3;
+    --eh-foco: #4f46e5;
+    --bs-primary-rgb: 67, 56, 202;
+    --bs-secondary-rgb: 82, 96, 121;
+}
+
+[data-bs-theme="dark"] {
+    --eh-fondo: #101728;
+    --eh-panel: #192339;
+    --eh-suave: #1e2943;
+    --eh-seccion: #141e33;
+    --eh-linea: #374665;
+    --eh-control: #6d7da2;
+    --eh-texto: #f0f3ff;
+    --eh-sec: #bac6e1;
+    --eh-acento: #c6c0ff;
+    --eh-marca: #302b59;
+    --eh-destello: #29254e;
+    --eh-peligro: #ff9da9;
+    --eh-peligro-fondo: #472938;
+    --eh-exito: #a2ebc8;
+    --eh-exito-fondo: #1d4039;
+    --eh-sombra: #0005;
+    --eh-boton: #5148cf;
+    --eh-boton-activo: #3f36ad;
+    --eh-foco: #aaa4ff;
+    --bs-primary-rgb: 198, 192, 255;
+    --bs-secondary-rgb: 186, 198, 225;
+    --bs-danger-rgb: 255, 157, 169;
+    --bs-success-rgb: 162, 235, 200;
+    --bs-body-bg: var(--eh-panel);
+    --bs-body-color: var(--eh-texto);
+    --bs-secondary-color: var(--eh-sec);
+    --bs-secondary-bg: var(--eh-suave);
+    --bs-tertiary-bg: var(--eh-suave);
+    --bs-border-color: var(--eh-linea);
+}
+
+:focus-visible { outline: 3px solid var(--eh-foco); outline-offset: 3px; }
+.form-control, .form-select { border-color: var(--eh-control); }
+.form-control:focus, .form-select:focus, .form-check-input:focus {
+    border-color: var(--eh-foco);
+    box-shadow: 0 0 0 .2rem color-mix(in srgb, var(--eh-foco) 28%, transparent);
+}
+.form-control[aria-invalid="true"] { border-color: var(--eh-peligro); }
+.form-control:focus-visible, .form-select:focus-visible, .form-check-input:focus-visible {
+    outline: 2px solid var(--eh-foco);
+    outline-offset: 2px;
+}
+.form-check-input:checked { background-color: var(--eh-boton); border-color: var(--eh-boton); }
+[data-bs-theme="dark"] .text-bg-primary { color: #fff !important; background-color: var(--eh-boton) !important; }
+[data-bs-theme="dark"] .text-bg-success { color: var(--eh-exito) !important; background-color: var(--eh-exito-fondo) !important; }
+.btn-primary {
+    --bs-btn-bg: var(--eh-boton);
+    --bs-btn-border-color: var(--eh-boton);
+    --bs-btn-hover-bg: var(--eh-boton-activo);
+    --bs-btn-hover-border-color: var(--eh-boton-activo);
+    --bs-btn-active-bg: var(--eh-boton-activo);
+    --bs-btn-active-border-color: var(--eh-boton-activo);
+    --bs-btn-disabled-bg: var(--eh-boton);
+    --bs-btn-disabled-border-color: var(--eh-boton);
+}
+.btn-outline-primary {
+    --bs-btn-color: var(--eh-acento);
+    --bs-btn-border-color: var(--eh-control);
+    --bs-btn-hover-color: var(--eh-acento);
+    --bs-btn-hover-bg: var(--eh-marca);
+    --bs-btn-hover-border-color: var(--eh-acento);
+    --bs-btn-active-color: var(--eh-acento);
+    --bs-btn-active-bg: var(--eh-marca);
+    --bs-btn-active-border-color: var(--eh-acento);
+}
+.btn-outline-secondary {
+    --bs-btn-color: var(--eh-sec);
+    --bs-btn-border-color: var(--eh-control);
+    --bs-btn-hover-color: var(--eh-texto);
+    --bs-btn-hover-bg: var(--eh-suave);
+    --bs-btn-hover-border-color: var(--eh-sec);
+}
+.btn-outline-danger {
+    --bs-btn-color: var(--eh-peligro);
+    --bs-btn-border-color: var(--eh-peligro);
+    --bs-btn-hover-color: var(--eh-peligro);
+    --bs-btn-hover-bg: var(--eh-peligro-fondo);
+    --bs-btn-hover-border-color: var(--eh-peligro);
+}
+
+.apariencia { position: relative; color: var(--eh-texto); }
+.apariencia summary {
+    display: flex;
+    align-items: center;
+    gap: .48rem;
+    min-height: 42px;
+    padding: .5rem .68rem;
+    border: 1px solid var(--eh-control);
+    border-radius: 9px;
+    background: var(--eh-panel);
+    cursor: pointer;
+    font-size: .875rem;
+    font-weight: 600;
+    list-style: none;
+}
+.apariencia summary::-webkit-details-marker { display: none; }
+.apariencia summary:hover { background: var(--eh-suave); }
+.barra-navegacion .apariencia summary {
+    background: #ffffff12;
+    color: #f5f6ff;
+    border-color: #8996ba;
+}
+.barra-navegacion .apariencia summary:hover { background: #ffffff22; }
+.barra-navegacion .apariencia summary:focus-visible { outline-color: #c6c0ff; }
+.apariencia-menu {
+    position: absolute;
+    z-index: 15;
+    inset-inline-end: 0;
+    width: max-content;
+    min-width: 184px;
+    margin-top: .4rem;
+    padding: .35rem;
+    background: var(--eh-panel);
+    border: 1px solid var(--eh-linea);
+    border-radius: 11px;
+    box-shadow: 0 10px 30px var(--eh-sombra);
+}
+.apariencia-menu label {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    min-height: 40px;
+    padding: .35rem .6rem;
+    border-radius: 6px;
+    color: var(--eh-texto);
+    cursor: pointer;
+}
+.apariencia-menu label:is(:hover, :has(:checked)) { background: var(--eh-marca); }
+.apariencia-menu .form-check-input { margin-top: 0; }
+
+.eventhub-dialog {
+    width: min(680px, calc(100% - 1.3rem));
+    max-height: calc(100dvh - 1.4rem);
+    padding: 0;
+    border: 1px solid var(--eh-linea);
+    border-radius: 16px;
+    color: var(--eh-texto);
+    background: var(--eh-panel);
+    box-shadow: 0 20px 65px var(--eh-sombra);
+}
+.eventhub-dialog::backdrop { background: #101a33a8; }
+.eventhub-dialog-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--eh-linea);
+    background: var(--eh-panel);
+}
+.eventhub-dialog-header h2 { font-size: 1.24rem; font-weight: 750; margin: 0; }
+.eventhub-dialog-header .btn-close { flex-shrink: 0; }
+.eventhub-dialog-body { padding: 1.15rem 1.25rem; }
+.eventhub-dialog-buttons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .55rem; margin-top: 1rem; }
+
+@media (max-width: 530px) {
+    .eventhub-dialog-body, .eventhub-dialog-header { padding-inline: .9rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .tarjeta-evento { transition: none; }
+}

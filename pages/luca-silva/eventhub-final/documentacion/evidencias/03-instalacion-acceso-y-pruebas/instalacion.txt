@@ -1,0 +1,81 @@
+Requisito Node.js ausente
+Instala Node.js 24 o posterior y vuelve a ejecutar este archivo.
+
+Arranque sin configuración
+No se pudo iniciar EventHub. Falta .env. Ejecuta INSTALAR_EVENTHUB.bat o sigue el README.
+
+Cliente MySQL inválido
+11.19.1
+Requisitos: Node.js 24+, npm, MySQL Server 8.4 en ejecución y el cliente mysql.exe.
+Ruta completa de mysql.exe:
+Instalación detenida. No fue posible abrir mysql.exe. Verifica la ruta del cliente de MySQL.
+
+Sin conexión al puerto indicado
+11.19.1
+Requisitos: Node.js 24+, npm, MySQL Server 8.4 en ejecución y el cliente mysql.exe.
+Ruta completa de mysql.exe:
+Puerto MySQL local [3306]:
+Instalación detenida. MySQL no responde en 127.0.0.1:1. Comprueba servidor y puerto.
+
+Credenciales incorrectas
+11.19.1
+Requisitos: Node.js 24+, npm, MySQL Server 8.4 en ejecución y el cliente mysql.exe.
+Ruta completa de mysql.exe:
+Puerto MySQL local [3306]:
+Instalando dependencias (npm ci)…
+
+added 79 packages in 4s
+Cuenta MySQL con permisos de instalación:
+Contraseña de esa cuenta (entrada oculta):
+Instalación detenida. MySQL rechazó las credenciales. Verifica cuenta, contraseña y puerto.
+
+Instalación nueva en carpeta con espacios
+11.19.1
+Requisitos: Node.js 24+, npm, MySQL Server 8.4 en ejecución y el cliente mysql.exe.
+Ruta completa de mysql.exe:
+Puerto MySQL local [3306]:
+Instalando dependencias (npm ci)…
+
+added 79 packages in 4s
+Cuenta MySQL con permisos de instalación:
+Contraseña de esa cuenta (entrada oculta):
+Aplicando setup.sql…
+Aplicando schema.sql…
+Aplicando seed.sql…
+Aplicando demo.sql…
+Token administrativo configurado. Consulta su valor con npm run token:admin.
+Instalación nueva verificada con la cuenta de ejecución restringida.
+Registros: 8 eventos, 12 participantes, 16 inscripciones.
+Ejecuta INICIAR_EVENTHUB.bat para abrir el portal y CONSULTAR_TOKEN.bat para acceder al panel.
+
+Segunda instalación: verificación sin recargar SQL
+11.19.1
+Requisitos: Node.js 24+, npm, MySQL Server 8.4 en ejecución y el cliente mysql.exe.
+Ruta completa de mysql.exe:
+Puerto MySQL local [33383]:
+Instalando dependencias (npm ci)…
+
+added 79 packages in 4s
+La configuración local y el token se conservan.
+Instalación existente verificada. Datos y credenciales de ejecución conservados.
+Registros: 8 eventos, 12 participantes, 16 inscripciones.
+Ejecuta INICIAR_EVENTHUB.bat para abrir el portal y CONSULTAR_TOKEN.bat para acceder al panel.
+
+Esquema ajeno a la copia: instalación detenida
+11.19.1
+Requisitos: Node.js 24+, npm, MySQL Server 8.4 en ejecución y el cliente mysql.exe.
+Ruta completa de mysql.exe:
+Puerto MySQL local [3306]:
+Instalando dependencias (npm ci)…
+
+added 79 packages in 4s
+Cuenta MySQL con permisos de instalación:
+Contraseña de esa cuenta (entrada oculta):
+Instalación detenida. El esquema o la cuenta ya existe y esta copia no acredita su instalación. Verifica el puerto, el esquema y la cuenta en MySQL Workbench. Conserva los objetos existentes. Puedes usar la instalación manual o una instancia MySQL separada.
+
+Consulta del token mediante BAT comprobada en memoria.
+Inicio mediante BAT en 127.0.0.1:4650.
+Portal, guía y panel: HTTP 200. API privada sin token: HTTP 401.
+Listados autenticados: 8 eventos, 12 participantes y 16 inscripciones.
+Segundo inicio: puerto ocupado
+No se pudo iniciar EventHub. El puerto está ocupado. Usa la instancia abierta o revisa PORT en .env.

@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1428" height="1080" viewBox="0 0 1428 1080" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">EventHub, diagrama entidad–relación físico</title>
+  <desc id="descripcion">Participantes y eventos se relacionan con inscripciones mediante dos claves foráneas obligatorias. Cada padre puede tener cero o muchas inscripciones. Las tres tablas muestran todos los campos y sus tipos de MySQL.</desc>
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; fill: #151b35; }
+    .titulo { font-size: 36px; font-weight: 700; }
+    .sub { font-size: 17px; fill: #3e4867; }
+    .entidad { font-size: 25px; fill: #fff; font-weight: 700; }
+    .campo { font-family: Consolas, monospace; font-size: 16px; }
+    .clave { fill: #3b2b91; font-size: 14px; font-weight: 700; }
+    .nota { font-size: 16px; }
+    .relacion { font-size: 17px; font-weight: 700; fill: #342566; }
+    .linea { stroke: #5847a3; stroke-width: 3; fill: none; }
+  </style>
+  <rect width="1428" height="1080" fill="#f5f6fc"/>
+  <text class="titulo" x="48" y="61">EventHub · Diagrama entidad–relación</text>
+  <text class="sub" x="48" y="92">Esquema físico en MySQL 8.4 · InnoDB · utf8mb4 / utf8mb4_0900_as_ci</text>
+  <g aria-label="Relaciones de uno a muchos">
+    <path class="linea" d="M573 237 H664 V317 H720 M732 317 H770 M744 317 L766 309 M744 317 L766 325 M586 228 V246 M594 228 V246"/>
+    <path class="linea" d="M573 566 H692 V344 H720 M732 344 H770 M744 344 L766 336 M744 344 L766 352 M586 557 V575 M594 557 V575"/>
+    <circle class="linea" cx="726" cy="317" r="6"/>
+    <circle class="linea" cx="726" cy="344" r="6"/>
+    <text class="relacion" x="598" y="227">1</text>
+    <text class="relacion" x="598" y="555">1</text>
+    <text class="relacion" x="704" y="298">0..N</text>
+    <text class="relacion" x="704" y="375">0..N</text>
+  </g>
+  <g id="participantes" transform="translate(48 124)">
+    <rect width="525" height="292" rx="14" fill="#fff" stroke="#c4cbe5"/>
+    <path d="M14 0H511Q525 0 525 14V49H0V14Q0 0 14 0Z" fill="#342566"/>
+    <text class="entidad" x="19" y="33">participantes</text>
+    <g data-campo="id">
+      <rect x="1" y="54" width="523" height="27" fill="#f0f2fb"/>
+      <text class="clave" x="16" y="72">PK</text>
+      <text class="campo" x="57" y="72">id</text>
+      <text class="campo" x="248" y="72">BIGINT UNSIGNED · AI</text>
+    </g>
+    <g data-campo="nombre">
+      <rect x="1" y="81" width="523" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="99">nombre</text>
+      <text class="campo" x="248" y="99">VARCHAR(80)</text>
+    </g>
+    <g data-campo="apellido">
+      <rect x="1" y="108" width="523" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="126">apellido</text>
+      <text class="campo" x="248" y="126">VARCHAR(80)</text>
+    </g>
+    <g data-campo="correo">
+      <rect x="1" y="135" width="523" height="27" fill="#fff"/>
+      <text class="clave" x="16" y="153">UQ</text>
+      <text class="campo" x="57" y="153">correo</text>
+      <text class="campo" x="248" y="153">VARCHAR(254)</text>
+    </g>
+    <g data-campo="telefono">
+      <rect x="1" y="162" width="523" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="180">telefono</text>
+      <text class="campo" x="248" y="180">VARCHAR(40) · NULL</text>
+    </g>
+    <g data-campo="estado">
+      <rect x="1" y="189" width="523" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="207">estado</text>
+      <text class="campo" x="248" y="207">VARCHAR(12) · 'activo'</text>
+    </g>
+    <g data-campo="creado_en">
+      <rect x="1" y="216" width="523" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="234">creado_en</text>
+      <text class="campo" x="248" y="234">TIMESTAMP · ahora</text>
+    </g>
+    <text class="nota" x="17" y="266">Correo único. Estado activo o inactivo.</text>
+  </g>
+  <g id="eventos" transform="translate(48 457)">
+    <rect width="525" height="502" rx="14" fill="#fff" stroke="#c4cbe5"/>
+    <path d="M14 0H511Q525 0 525 14V49H0V14Q0 0 14 0Z" fill="#254772"/>
+    <text class="entidad" x="19" y="33">eventos</text>
+    <g data-campo="id">
+      <rect x="1" y="54" width="523" height="27" fill="#f0f2fb"/>
+      <text class="clave" x="16" y="72">PK</text>
+      <text class="campo" x="57" y="72">id</text>
+      <text class="campo" x="248" y="72">BIGINT UNSIGNED · AI</text>
+    </g>
+    <g data-campo="nombre">
+      <rect x="1" y="81" width="523" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="99">nombre</text>
+      <text class="campo" x="248" y="99">VARCHAR(120)</text>
+    </g>
+    <g data-campo="descripcion">
+      <rect x="1" y="108" width="523" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="126">descripcion</text>
+      <text class="campo" x="248" y="126">VARCHAR(2000)</text>
+    </g>
+    <g data-campo="categoria">
+      <rect x="1" y="135" width="523" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="153">categoria</text>
+      <text class="campo" x="248" y="153">VARCHAR(45)</text>
+    </g>
+    <g data-campo="modalidad">
+      <rect x="1" y="162" width="523" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="180">modalidad</text>
+      <text class="campo" x="248" y="180">VARCHAR(12)</text>
+    </g>
+    <g data-campo="fecha">
+      <rect x="1" y="189" width="523" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="207">fecha</text>
+      <text class="campo" x="248" y="207">DATE</text>
+    </g>
+    <g data-campo="ubicacion">
+      <rect x="1" y="216" width="523" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="234">ubicacion</text>
+      <text class="campo" x="248" y="234">VARCHAR(180)</text>
+    </g>
+    <g data-campo="detalle_modalidad">
+      <rect x="1" y="243" width="523" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="261">detalle_modalidad</text>
+      <text class="campo" x="248" y="261">VARCHAR(240)</text>
+    </g>
+    <g data-campo="precio_base">
+      <rect x="1" y="270" width="523" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="288">precio_base</text>
+      <text class="campo" x="248" y="288">DECIMAL(10,2)</text>
+    </g>
+    <g data-campo="materiales">
+      <rect x="1" y="297" width="523" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="315">materiales</text>
+      <text class="campo" x="248" y="315">JSON</text>
+    </g>
+    <g data-campo="capacidad">
+      <rect x="1" y="324" width="523" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="342">capacidad</text>
+      <text class="campo" x="248" y="342">INT UNSIGNED</text>
+    </g>
+    <g data-campo="estado">
+      <rect x="1" y="351" width="523" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="369">estado</text>
+      <text class="campo" x="248" y="369">VARCHAR(12) · 'activo'</text>
+    </g>
+    <g data-campo="creado_en">
+      <rect x="1" y="378" width="523" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="396">creado_en</text>
+      <text class="campo" x="248" y="396">TIMESTAMP · ahora</text>
+    </g>
+    <text class="nota" x="17" y="428">Modalidad presencial o virtual. Estado activo o inactivo.</text>
+    <text class="nota" x="17" y="452">Precio ≥ 0. Capacidad de 1 a 100 000. JSON validado.</text>
+    <text class="nota" x="17" y="476">Índice de catálogo (estado, fecha, id).</text>
+  </g>
+  <g id="inscripciones" transform="translate(770 216)">
+    <rect width="610" height="628" rx="14" fill="#fff" stroke="#c4cbe5"/>
+    <path d="M14 0H596Q610 0 610 14V49H0V14Q0 0 14 0Z" fill="#3b2b91"/>
+    <text class="entidad" x="19" y="33">inscripciones</text>
+    <g data-campo="id">
+      <rect x="1" y="54" width="608" height="27" fill="#f0f2fb"/>
+      <text class="clave" x="16" y="72">PK</text>
+      <text class="campo" x="57" y="72">id</text>
+      <text class="campo" x="260" y="72">BIGINT UNSIGNED · AI</text>
+    </g>
+    <g data-campo="id_participante">
+      <rect x="1" y="81" width="608" height="27" fill="#fff"/>
+      <text class="clave" x="16" y="99">FK</text>
+      <text class="campo" x="57" y="99">id_participante</text>
+      <text class="campo" x="260" y="99">BIGINT UNSIGNED</text>
+    </g>
+    <g data-campo="id_evento">
+      <rect x="1" y="108" width="608" height="27" fill="#f0f2fb"/>
+      <text class="clave" x="16" y="126">FK</text>
+      <text class="campo" x="57" y="126">id_evento</text>
+      <text class="campo" x="260" y="126">BIGINT UNSIGNED</text>
+    </g>
+    <g data-campo="precio_base">
+      <rect x="1" y="135" width="608" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="153">precio_base</text>
+      <text class="campo" x="260" y="153">DECIMAL(10,2)</text>
+    </g>
+    <g data-campo="materiales">
+      <rect x="1" y="162" width="608" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="180">materiales</text>
+      <text class="campo" x="260" y="180">JSON</text>
+    </g>
+    <g data-campo="total_materiales">
+      <rect x="1" y="189" width="608" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="207">total_materiales</text>
+      <text class="campo" x="260" y="207">DECIMAL(10,2)</text>
+    </g>
+    <g data-campo="subtotal">
+      <rect x="1" y="216" width="608" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="234">subtotal</text>
+      <text class="campo" x="260" y="234">DECIMAL(10,2)</text>
+    </g>
+    <g data-campo="cupon">
+      <rect x="1" y="243" width="608" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="261">cupon</text>
+      <text class="campo" x="260" y="261">VARCHAR(30) · NULL</text>
+    </g>
+    <g data-campo="descuento">
+      <rect x="1" y="270" width="608" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="288">descuento</text>
+      <text class="campo" x="260" y="288">DECIMAL(10,2)</text>
+    </g>
+    <g data-campo="total">
+      <rect x="1" y="297" width="608" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="315">total</text>
+      <text class="campo" x="260" y="315">DECIMAL(10,2)</text>
+    </g>
+    <g data-campo="estado">
+      <rect x="1" y="324" width="608" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="342">estado</text>
+      <text class="campo" x="260" y="342">VARCHAR(12) · 'activa'</text>
+    </g>
+    <g data-campo="acceso_hash">
+      <rect x="1" y="351" width="608" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="369">acceso_hash</text>
+      <text class="campo" x="260" y="369">BINARY(32) · NULL</text>
+    </g>
+    <g data-campo="creada_en">
+      <rect x="1" y="378" width="608" height="27" fill="#f0f2fb"/>
+      <text class="campo" x="57" y="396">creada_en</text>
+      <text class="campo" x="260" y="396">TIMESTAMP · ahora</text>
+    </g>
+    <g data-campo="cancelada_en">
+      <rect x="1" y="405" width="608" height="27" fill="#fff"/>
+      <text class="campo" x="57" y="423">cancelada_en</text>
+      <text class="campo" x="260" y="423">TIMESTAMP · NULL</text>
+    </g>
+    <g data-campo="activa">
+      <rect x="1" y="432" width="608" height="27" fill="#e5ddff"/>
+      <text class="clave" x="16" y="450">G</text>
+      <text class="campo" x="57" y="450">activa</text>
+      <text class="campo" x="260" y="450">TINYINT · generada STORED</text>
+    </g>
+    <text class="nota" x="17" y="482">UQ (id_participante, id_evento, activa).</text>
+    <text class="nota" x="17" y="506">activa = 1 si el estado es «activa», NULL al cancelar.</text>
+    <text class="nota" x="17" y="530">Estado activa sin fecha de cancelación o cancelada con fecha.</text>
+    <text class="nota" x="17" y="554">JSON validado. Subtotal = base + extras. Total = subtotal − descuento.</text>
+    <text class="nota" x="17" y="578">Cupón EVENTHUB10 aplica 10 % redondeado. Sin cupón, descuento 0.</text>
+    <text class="nota" x="17" y="602">Índices (id_evento, estado) y (acceso_hash, id).</text>
+  </g>
+  <text class="sub" x="48" y="986">PK clave primaria · FK clave foránea · UQ clave única · G columna generada · AI AUTO_INCREMENT · ahora DEFAULT CURRENT_TIMESTAMP</text>
+  <text class="sub" x="48" y="1017">Campos NOT NULL salvo los marcados como NULL y la columna generada. Los estados entre comillas son valores por defecto.</text>
+  <text class="sub" x="48" y="1048">Cada inscripción referencia un participante y un evento. Ambas FK usan ON DELETE RESTRICT y ON UPDATE RESTRICT.</text>
+</svg>

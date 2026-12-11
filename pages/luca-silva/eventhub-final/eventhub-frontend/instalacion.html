@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Instalación | EventHub</title>
+    <script src="/js/shared/apariencia.js"></script>
+    <link rel="stylesheet" href="/assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/bootstrap-icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/apariencia.css">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+    <main class="admin-login">
+        <article class="admin-login-card admin-guide" aria-labelledby="titulo-instalacion">
+            <a class="admin-back" href="/admin/"><i class="bi bi-arrow-left" aria-hidden="true"></i> Volver al acceso administrativo</a>
+            <div class="admin-login-heading">
+                <div class="admin-brand login-brand">
+                    <span class="admin-brand-icon"><i class="bi bi-calendar3" aria-hidden="true"></i></span>
+                    <span>EventHub</span>
+                </div>
+                <div data-apariencia></div>
+            </div>
+            <h1 id="titulo-instalacion">Instalación de EventHub</h1>
+            <p class="admin-muted">Usa los archivos de la carpeta principal del proyecto en Windows.</p>
+            <h2>Requisitos previos</h2>
+            <p>Node.js 24 o posterior con npm, MySQL Server 8.4 en ejecución, su cliente <code>mysql.exe</code> y una cuenta con permisos de instalación.</p>
+            <h2>Instalación rápida</h2>
+            <ol>
+                <li>Abre <code>INSTALAR_EVENTHUB.bat</code>. Indica el puerto MySQL y, si se solicita, la ruta del cliente y las credenciales de instalación. Espera la confirmación.</li>
+                <li>Abre <code>INICIAR_EVENTHUB.bat</code>. La terminal muestra las direcciones del portal y del panel. Usa <kbd>Ctrl</kbd> + <kbd>C</kbd> para detener el servidor.</li>
+                <li>Para administrar, abre <code>CONSULTAR_TOKEN.bat</code> y copia el valor de la terminal en el campo de acceso.</li>
+            </ol>
+            <div class="d-flex flex-wrap gap-2 my-3">
+                <a class="btn btn-primary" href="/">Abrir portal</a>
+                <a class="btn btn-outline-primary" href="/admin/">Abrir administración</a>
+            </div>
+            <p class="mb-0"><a href="/README.md">README completo (Markdown)</a></p>
+        </article>
+    </main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Administración | EventHub</title>
+    <script src="/js/shared/apariencia.js"></script>
+    <link rel="stylesheet" href="/assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/bootstrap-icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/apariencia.css">
+    <link rel="stylesheet" href="/css/admin.css">
+    <script type="module" src="/js/admin/main.js"></script>
+</head>
+<body>
+    <a class="visually-hidden-focusable admin-skip" href="#contenido">Saltar al contenido</a>
+    <main class="admin-login" id="acceso" aria-labelledby="titulo-acceso" tabindex="-1">
+        <div class="admin-login-card">
+            <a class="admin-back" href="/"><i class="bi bi-arrow-left" aria-hidden="true"></i> Volver al portal</a>
+            <div class="admin-login-heading" id="apariencia-acceso">
+                <div class="admin-brand login-brand">
+                    <span class="admin-brand-icon"><i class="bi bi-calendar3" aria-hidden="true"></i></span>
+                    <span>EventHub</span>
+                </div>
+                <div data-apariencia></div>
+            </div>
+            <h1 id="titulo-acceso">Acceso administrativo</h1>
+            <p class="admin-muted">Gestiona los participantes, los eventos y las inscripciones de EventHub.</p>
+            <form id="form-acceso" autocomplete="off">
+                <label class="form-label" for="token-admin">Token administrativo</label>
+                <div class="input-group">
+                    <input class="form-control" id="token-admin" type="password" required minlength="32" maxlength="128"
+                        placeholder="Pega aquí el token de tu instalación" spellcheck="false" autocomplete="off" autocapitalize="none">
+                    <button class="btn btn-outline-secondary" type="button" id="mostrar-token"
+                        aria-controls="token-admin" aria-label="Mostrar token" disabled>Mostrar</button>
+                </div>
+                <p id="aviso-acceso" class="admin-auth-message" role="status"></p>
+                <button class="btn btn-primary w-100" type="submit" disabled>Ingresar <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+            </form>
+            <section class="admin-login-ayuda" aria-labelledby="titulo-ayuda-token">
+                <h2 id="titulo-ayuda-token">Consulta del token</h2>
+                <p>Ejecuta <code>CONSULTAR_TOKEN.bat</code> desde la carpeta principal de EventHub y copia el valor que aparece en la terminal.</p>
+                <a href="/instalacion.html">Instrucciones de instalación</a>
+            </section>
+        </div>
+    </main>
+
+    <div class="admin-shell" id="administracion" hidden>
+        <aside class="admin-sidebar">
+            <a class="admin-brand" href="#participantes">
+                <span class="admin-brand-icon"><i class="bi bi-calendar3" aria-hidden="true"></i></span>
+                <span>EventHub<small>Administración</small></span>
+            </a>
+            <nav class="admin-nav" aria-label="Módulos administrativos">
+                <a href="#participantes" data-modulo="participantes"><i class="bi bi-people" aria-hidden="true"></i> Participantes</a>
+                <a href="#eventos" data-modulo="eventos"><i class="bi bi-calendar-event" aria-hidden="true"></i> Eventos</a>
+                <a href="#inscripciones" data-modulo="inscripciones"><i class="bi bi-ticket-perforated" aria-hidden="true"></i> Inscripciones</a>
+            </nav>
+            <div class="admin-sidebar-footer">
+                <a href="/"><i class="bi bi-arrow-up-right-square" aria-hidden="true"></i> Portal público</a>
+                <button type="button" id="cerrar-sesion"><i class="bi bi-box-arrow-right" aria-hidden="true"></i> Cerrar sesión</button>
+            </div>
+        </aside>
+        <main id="contenido" class="admin-main" tabindex="-1">
+            <header class="admin-heading">
+                <div>
+                    <h1 id="titulo-modulo" tabindex="-1"></h1>
+                    <p id="descripcion-modulo" class="admin-muted"></p>
+                </div>
+                <div class="admin-heading-actions" id="apariencia-panel">
+                    <button class="btn btn-primary" type="button" id="nuevo-registro"></button>
+                </div>
+            </header>
+            <div id="aviso-modulo" class="admin-feedback" role="status" aria-atomic="true"></div>
+            <section id="vista" aria-labelledby="titulo-modulo"></section>
+        </main>
+    </div>
+
+    <dialog class="eventhub-dialog" id="dialogo" aria-labelledby="titulo-dialogo">
+        <div class="eventhub-dialog-header">
+            <h2 id="titulo-dialogo"></h2>
+            <button class="btn-close" type="button" id="cerrar-dialogo" aria-label="Cerrar"></button>
+        </div>
+        <div id="contenido-dialogo" class="eventhub-dialog-body"></div>
+    </dialog>
+</body>
+</html>

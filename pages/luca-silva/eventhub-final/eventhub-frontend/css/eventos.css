@@ -1,0 +1,122 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--eh-fondo);
+    color: var(--eh-texto);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+    .tarjeta-evento { transition: box-shadow .2s, border-color .2s; }
+}
+
+.salto-contenido:focus {
+    position: fixed;
+    z-index: 1100;
+    inset: .6rem auto auto .6rem;
+    padding: .6rem .8rem;
+    border-radius: 8px;
+    color: var(--eh-texto);
+    background: var(--eh-panel);
+}
+.barra-navegacion {
+    --bs-navbar-color: #e0e5f7;
+    --bs-navbar-hover-color: #fff;
+    background: var(--eh-navy);
+    padding: .8rem 0;
+}
+.barra-navegacion .container { column-gap: .45rem; }
+.navbar-brand { display: flex; gap: .5rem; align-items: center; font-size: 1.4rem; }
+.navbar-brand i { color: #bdadff; }
+.barra-navegacion .nav-link:focus-visible, .pie-pagina a:focus-visible { outline-color: #c6c0ff; }
+
+.seccion-inicio {
+    background: linear-gradient(120deg, #17213b 12%, #2b2470 64%, #4333ad);
+    padding: clamp(3.25rem, 8vw, 6.15rem) 0;
+    border-top: 1px solid #ffffff20;
+}
+.seccion-inicio h1 {
+    max-width: 17ch;
+    font-size: clamp(2.5rem, 6vw, 4.6rem);
+    font-weight: 750;
+    letter-spacing: -.05em;
+    line-height: 1.04;
+}
+.seccion-inicio .lead { max-width: 52ch; color: #e8e5ff; }
+.seccion-inicio .btn-light { color: #302770; font-weight: 700; }
+
+.titulo-seccion {
+    margin-bottom: 1rem;
+    font-size: clamp(1.65rem, 3vw, 2.2rem);
+    font-weight: 750;
+    letter-spacing: -.025em;
+}
+.filtros-catalogo {
+    margin-inline: 0;
+    margin-top: .1rem;
+    padding: 0 .35rem .85rem;
+    border: 1px solid var(--eh-linea);
+    border-radius: 14px;
+    background: var(--eh-panel);
+}
+
+.tarjeta-evento, #contenedorInscripciones .card {
+    border: 1px solid var(--eh-linea);
+    border-radius: 15px;
+    background: var(--eh-panel);
+    color: var(--eh-texto);
+}
+.tarjeta-evento:hover { box-shadow: 0 8px 24px var(--eh-sombra); border-color: var(--eh-control); }
+.tarjeta-evento .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1rem, 2vw, 1.55rem);
+}
+.tarjeta-evento .badge { align-self: flex-start; }
+.tarjeta-evento .card-title { overflow-wrap: anywhere; font-weight: 750; }
+.tarjeta-evento .acciones-evento { margin-top: auto; }
+.tarjeta-evento p i { color: var(--eh-acento); margin-inline-end: .4rem; }
+.tarjeta-evento [data-precios] { padding: .7rem .8rem; background: var(--eh-suave); border-radius: 10px; }
+
+.seccion-formulario { background: var(--eh-seccion); }
+.seccion-formulario .card { border-radius: 18px; background: var(--eh-panel); }
+.grupo-inscripcion { min-width: 0; }
+.grupo-inscripcion + .grupo-inscripcion { padding-top: 1rem; border-top: 1px solid var(--eh-linea); }
+.grupo-inscripcion legend { float: none; width: auto; margin-bottom: .6rem; font-size: 1.06rem; font-weight: 750; }
+.form-label { font-size: .9rem; font-weight: 700; }
+.form-control, .form-select { border-radius: 8px; min-height: 42px; }
+.form-select { padding-inline-end: 2.25rem; }
+.resumen-inscripcion {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: var(--eh-suave);
+    border: 1px solid var(--eh-linea);
+    border-radius: 12px;
+}
+.resumen-inscripcion #totalInscripcion { color: var(--eh-acento); }
+.estado-vacio {
+    background: var(--eh-panel);
+    border: 1px dashed var(--eh-control);
+    border-radius: 15px;
+}
+.icono-vacio { font-size: 2.5rem; color: var(--eh-acento); }
+.dialogo-publico { width: min(460px, calc(100% - 1.3rem)); }
+.modal-content { border-radius: 16px; }
+#modalPrecios { padding: .7rem .8rem; border-radius: 10px; background: var(--eh-suave); }
+
+.pie-pagina { background: var(--eh-navy); color: #e0e5f7; padding: 2.7rem 0 1.1rem; }
+.pie-pagina h2 { color: #fff; font-size: 1.1rem; font-weight: 750; }
+.pie-pagina h2 i { color: #c6b7ff; }
+.pie-pagina a { display: inline-block; padding: .15rem 0; color: #ded7ff; text-underline-offset: .18em; }
+.pie-pagina a:hover { color: #fff; }
+.pie-cierre {
+    border-top: 1px solid #647191;
+    margin-top: 1.5rem;
+    padding-top: .95rem;
+    font-size: .875rem;
+}
+
+@media (max-width: 430px) {
+    .navbar-brand { font-size: 1.2rem; margin-inline-end: 0; }
+    .navbar-toggler { padding-inline: .45rem; }
+    .seccion-inicio .lead { font-size: 1rem; }
+}

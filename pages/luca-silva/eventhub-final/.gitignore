@@ -1,0 +1,35 @@
+# Configuracion local y datos privados
+.env
+.env.*
+!.env.example
+credentials*.json
+credenciales*.json
+secrets/
+*.pem
+*.key
+*.pfx
+.npmrc
+# Dependencias, pruebas y archivos de trabajo
+node_modules/
+.runtime/
+.backups/
+coverage/
+*.log
+*.tmp
+*.bak
+perfil/
+perfiles/
+browser-profile*/
+chrome-admin-*/
+chrome-cdp-*/
+# Respaldos, bases locales y empaquetado
+backups/
+dumps/
+*.dump
+*.sql.gz
+dump*.sql
+*.sqlite*
+*.db
+*.zip
+Thumbs.db
+.DS_Store
